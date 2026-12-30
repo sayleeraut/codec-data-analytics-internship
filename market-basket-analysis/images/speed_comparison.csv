@@ -1,0 +1,10 @@
+min_support,itemsets,Apriori (s),FP-Growth (s),Faster,Speed-up (Apriori / FP-Growth)
+0.03,63,0.031,0.119,Apriori,0.262
+0.02,122,0.054,0.142,Apriori,0.382
+0.01,333,0.12,0.277,Apriori,0.433
+0.008,531,0.184,0.294,Apriori,0.627
+0.005,1001,0.295,0.331,Apriori,0.891
+0.003,2226,0.636,0.46,FP-Growth,1.382
+0.002,4223,1.03,0.497,FP-Growth,2.072
+0.002,6774,1.247,0.435,FP-Growth,2.868
+0.001,13492,2.11,0.796,FP-Growth,2.65
