@@ -1,0 +1,1471 @@
+EmployeeNumber,Department,JobRole,Age group,Income group,Tenure,MonthlyIncome,OverTime,JobSatisfaction,Left,Risk score,High risk
+1,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5993,Yes,4,1,0.852,True
+2,Research & Development,Research Scientist,46-60,Mid-high,6-10 yrs,5130,No,2,0,0.154,False
+4,Research & Development,Laboratory Technician,36-45,Lowest 25%,0-1 yr,2090,Yes,3,1,0.76,True
+5,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2909,Yes,3,0,0.586,False
+7,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3468,No,2,0,0.568,False
+8,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3068,No,4,0,0.264,False
+10,Research & Development,Laboratory Technician,46-60,Lowest 25%,0-1 yr,2670,Yes,1,0,0.454,False
+11,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2693,No,3,0,0.327,False
+12,Research & Development,Manufacturing Director,36-45,Highest 25%,6-10 yrs,9526,No,3,0,0.259,False
+13,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,5237,No,3,0,0.226,False
+14,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2426,No,2,0,0.266,False
+15,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4193,Yes,3,0,0.407,False
+16,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2911,No,3,0,0.598,False
+18,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2661,No,4,0,0.286,False
+19,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2028,Yes,3,1,0.921,True
+20,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,9980,No,1,0,0.136,False
+21,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3298,Yes,2,0,0.433,False
+22,Research & Development,Laboratory Technician,18-25,Low-mid,0-1 yr,2935,Yes,4,0,0.428,False
+23,Sales,Manager,46-60,Highest 25%,11+ yrs,15427,No,4,0,0.153,False
+24,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3944,Yes,4,0,0.477,False
+26,Research & Development,Manufacturing Director,18-25,Low-mid,2-5 yrs,4011,No,3,0,0.096,False
+27,Sales,Sales Representative,36-45,Low-mid,2-5 yrs,3407,No,1,1,0.703,True
+28,Research & Development,Research Director,26-35,Highest 25%,11+ yrs,11994,No,2,0,0.101,False
+30,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1232,No,4,0,0.245,False
+31,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,2960,No,1,1,0.446,False
+32,Research & Development,Manager,46-60,Highest 25%,11+ yrs,19094,No,3,0,0.01,False
+33,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3919,Yes,1,1,0.931,True
+35,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,6825,No,2,0,0.395,False
+36,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10248,No,4,0,0.059,False
+38,Sales,Manager,46-60,Highest 25%,2-5 yrs,18947,No,1,0,0.292,False
+39,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2496,No,4,0,0.409,False
+40,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,6465,Yes,4,0,0.23,False
+41,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2206,No,3,0,0.522,False
+42,Sales,Sales Representative,36-45,Lowest 25%,0-1 yr,2086,No,4,1,0.077,False
+45,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2293,Yes,4,1,0.654,False
+46,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2645,No,3,0,0.043,False
+47,Sales,Sales Representative,46-60,Lowest 25%,2-5 yrs,2683,Yes,3,1,0.93,True
+49,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2014,No,4,0,0.481,False
+51,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3419,Yes,1,0,0.738,True
+52,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5376,No,1,0,0.251,False
+53,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,1951,No,4,0,0.348,False
+54,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2341,No,1,0,0.187,False
+55,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2293,No,3,1,0.884,True
+56,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8726,No,3,0,0.146,False
+57,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,4011,No,4,0,0.194,False
+58,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19545,No,3,1,0.361,False
+60,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4568,No,3,0,0.498,False
+61,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3022,No,2,0,0.719,True
+62,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5772,Yes,4,0,0.607,False
+63,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2269,No,4,0,0.143,False
+64,Research & Development,Laboratory Technician,46-60,Mid-high,0-1 yr,5381,Yes,3,1,0.718,True
+65,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3441,Yes,3,1,0.801,True
+68,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5454,Yes,1,0,0.791,True
+70,Research & Development,Healthcare Representative,26-35,Highest 25%,2-5 yrs,9884,Yes,1,0,0.409,False
+72,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4157,Yes,4,0,0.817,True
+73,Research & Development,Research Director,26-35,Highest 25%,11+ yrs,13458,Yes,4,0,0.249,False
+74,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9069,No,1,0,0.267,False
+75,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4014,Yes,1,0,0.827,True
+76,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5915,No,4,0,0.053,False
+77,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5993,No,3,0,0.081,False
+78,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6162,Yes,4,0,0.447,False
+79,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2406,No,4,0,0.634,False
+80,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,18740,Yes,3,0,0.824,True
+81,Sales,Sales Executive,46-60,Mid-high,11+ yrs,7637,No,1,0,0.41,False
+83,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10096,No,3,0,0.111,False
+84,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,14756,Yes,3,0,0.08,False
+85,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,6499,No,2,0,0.478,False
+86,Research & Development,Research Scientist,36-45,Highest 25%,0-1 yr,9724,No,1,0,0.099,False
+88,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2194,No,1,0,0.558,False
+90,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3388,Yes,3,1,0.673,False
+91,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,5473,No,3,0,0.683,True
+94,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2703,No,2,0,0.06,False
+95,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2501,No,2,0,0.296,False
+96,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,6220,No,2,0,0.052,False
+97,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3038,No,4,0,0.491,False
+98,Research & Development,Manufacturing Director,26-35,Low-mid,11+ yrs,4424,No,4,0,0.076,False
+100,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4312,No,1,0,0.423,False
+101,Research & Development,Research Director,36-45,Highest 25%,0-1 yr,13245,Yes,1,0,0.371,False
+102,Research & Development,Research Director,36-45,Highest 25%,2-5 yrs,13664,No,3,0,0.297,False
+103,Human Resources,Human Resources,46-60,Mid-high,2-5 yrs,5021,Yes,2,0,0.664,False
+104,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5126,Yes,4,0,0.461,False
+105,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2859,No,3,0,0.232,False
+106,Sales,Sales Executive,46-60,Highest 25%,0-1 yr,10239,No,4,0,0.077,False
+107,Research & Development,Research Scientist,36-45,Mid-high,11+ yrs,5329,Yes,4,0,0.11,False
+110,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4325,No,2,0,0.245,False
+112,Research & Development,Manufacturing Director,46-60,Mid-high,6-10 yrs,7260,No,4,0,0.124,False
+113,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2322,No,1,0,0.797,True
+116,Research & Development,Laboratory Technician,46-60,Lowest 25%,2-5 yrs,2075,No,4,0,0.116,False
+117,Research & Development,Healthcare Representative,26-35,Low-mid,11+ yrs,4152,No,4,0,0.058,False
+118,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,9619,No,4,1,0.167,False
+119,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,13503,No,2,0,0.413,False
+120,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5441,Yes,4,0,0.687,True
+121,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5209,Yes,2,0,0.348,False
+124,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,10673,Yes,1,0,0.451,False
+125,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5010,No,3,0,0.262,False
+126,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,13549,No,3,0,0.405,False
+128,Sales,Sales Executive,18-25,Mid-high,2-5 yrs,4999,No,3,0,0.497,False
+129,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4221,No,3,0,0.215,False
+131,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,13872,No,3,0,0.193,False
+132,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2042,No,2,0,0.35,False
+133,Human Resources,Human Resources,36-45,Lowest 25%,2-5 yrs,2073,Yes,1,1,0.751,True
+134,Research & Development,Research Scientist,26-35,Low-mid,0-1 yr,2956,No,1,0,0.335,False
+137,Research & Development,Laboratory Technician,18-25,Low-mid,0-1 yr,2926,Yes,4,1,0.799,True
+138,Research & Development,Research Scientist,26-35,Low-mid,11+ yrs,4809,No,3,0,0.115,False
+139,Research & Development,Healthcare Representative,36-45,Mid-high,0-1 yr,5163,No,4,0,0.032,False
+140,Human Resources,Manager,46-60,Highest 25%,2-5 yrs,18844,No,4,0,0.023,False
+141,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,18172,Yes,2,0,0.342,False
+142,Sales,Sales Executive,18-25,Mid-high,6-10 yrs,5744,Yes,3,1,0.793,True
+143,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2889,No,4,0,0.12,False
+144,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2871,No,4,0,0.451,False
+145,Research & Development,Healthcare Representative,46-60,Mid-high,11+ yrs,7484,No,1,0,0.651,False
+147,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,6074,Yes,3,1,0.737,True
+148,Human Resources,Manager,46-60,Highest 25%,2-5 yrs,17328,Yes,4,0,0.109,False
+150,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2774,No,3,0,0.445,False
+151,Research & Development,Research Scientist,26-35,Low-mid,0-1 yr,4505,No,2,0,0.315,False
+152,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,7428,No,4,0,0.127,False
+153,Research & Development,Manager,26-35,Highest 25%,11+ yrs,11631,No,1,0,0.153,False
+154,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9738,No,4,0,0.165,False
+155,Research & Development,Laboratory Technician,36-45,Lowest 25%,0-1 yr,2835,No,4,0,0.504,False
+158,Sales,Manager,36-45,Highest 25%,11+ yrs,16959,Yes,4,0,0.142,False
+159,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2613,No,3,0,0.283,False
+160,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6146,No,2,0,0.209,False
+161,Research & Development,Research Scientist,46-60,Mid-high,2-5 yrs,4963,Yes,2,1,0.714,True
+162,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,19537,No,3,0,0.119,False
+163,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6172,Yes,3,1,0.888,True
+164,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2368,No,2,0,0.478,False
+165,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,10312,No,4,1,0.238,False
+167,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1675,Yes,3,1,0.899,True
+169,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2523,No,4,0,0.513,False
+170,Research & Development,Manufacturing Director,46-60,Mid-high,11+ yrs,6567,No,1,0,0.145,False
+171,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4739,No,3,0,0.306,False
+174,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,9208,No,4,0,0.374,False
+175,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4559,Yes,3,1,0.922,True
+176,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,8189,Yes,3,0,0.372,False
+177,Human Resources,Human Resources,26-35,Low-mid,6-10 yrs,2942,No,3,0,0.161,False
+178,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,4941,No,2,0,0.276,False
+179,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,10650,No,4,1,0.276,False
+182,Sales,Sales Executive,36-45,Mid-high,11+ yrs,5902,No,3,0,0.085,False
+183,Sales,Sales Executive,18-25,Highest 25%,2-5 yrs,8639,No,3,0,0.588,False
+184,Human Resources,Human Resources,26-35,Mid-high,11+ yrs,6347,Yes,4,0,0.345,False
+190,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4200,No,1,1,0.67,False
+192,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3452,No,4,0,0.304,False
+193,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4317,Yes,3,0,0.468,False
+194,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2632,No,3,0,0.389,False
+195,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4668,No,4,0,0.051,False
+197,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3204,No,1,0,0.46,False
+198,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2720,No,4,0,0.435,False
+199,Research & Development,Manager,36-45,Highest 25%,6-10 yrs,17181,No,1,0,0.247,False
+200,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2238,No,1,0,0.351,False
+201,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1483,No,2,0,0.54,False
+202,Research & Development,Research Scientist,36-45,Mid-high,11+ yrs,5605,No,2,0,0.318,False
+204,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7295,No,2,0,0.117,False
+205,Sales,Sales Representative,46-60,Lowest 25%,6-10 yrs,2306,Yes,3,0,0.777,True
+206,Research & Development,Laboratory Technician,36-45,Lowest 25%,11+ yrs,2348,No,2,0,0.29,False
+207,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8998,No,4,0,0.299,False
+208,Research & Development,Manufacturing Director,26-35,Low-mid,6-10 yrs,4319,No,3,0,0.017,False
+211,Research & Development,Manufacturing Director,46-60,Mid-high,0-1 yr,6132,No,3,0,0.308,False
+214,Research & Development,Research Scientist,46-60,Low-mid,0-1 yr,3346,Yes,2,0,0.817,True
+215,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10855,No,4,0,0.214,False
+216,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2231,No,3,0,0.589,False
+217,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2323,No,4,0,0.083,False
+218,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2024,No,2,0,0.239,False
+221,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2713,No,4,0,0.362,False
+223,Research & Development,Healthcare Representative,46-60,Highest 25%,2-5 yrs,9439,Yes,4,0,0.347,False
+224,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2566,Yes,3,0,0.395,False
+226,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,19926,No,2,0,0.06,False
+227,Research & Development,Research Scientist,36-45,Lowest 25%,6-10 yrs,2451,No,3,0,0.292,False
+228,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9419,No,4,0,0.198,False
+230,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,8686,No,4,0,0.286,False
+231,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3038,No,3,0,0.348,False
+233,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3058,Yes,2,0,0.709,True
+235,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2325,No,1,1,0.896,True
+238,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2088,No,2,0,0.669,False
+239,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,3072,No,1,0,0.129,False
+240,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5006,Yes,1,0,0.581,False
+241,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,4257,Yes,1,0,0.43,False
+242,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2500,No,4,0,0.259,False
+243,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1102,No,4,1,0.572,False
+244,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,10453,No,1,0,0.215,False
+245,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2288,No,4,0,0.369,False
+246,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3929,Yes,4,0,0.684,True
+247,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2311,No,2,0,0.333,False
+248,Sales,Sales Representative,36-45,Low-mid,2-5 yrs,3140,Yes,2,1,0.841,True
+249,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,3690,No,3,0,0.347,False
+250,Research & Development,Manufacturing Director,46-60,Low-mid,2-5 yrs,4450,No,1,0,0.139,False
+252,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2756,No,2,0,0.071,False
+253,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19033,No,3,0,0.073,False
+254,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,18722,No,2,0,0.014,False
+256,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,9547,No,3,0,0.089,False
+258,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,13734,No,2,0,0.03,False
+259,Research & Development,Manager,46-60,Highest 25%,11+ yrs,19999,No,3,0,0.049,False
+260,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2279,No,2,0,0.144,False
+261,Research & Development,Manufacturing Director,26-35,Mid-high,0-1 yr,5916,Yes,3,1,0.889,True
+262,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2089,No,4,0,0.018,False
+264,Research & Development,Manager,36-45,Highest 25%,11+ yrs,16792,No,4,0,0.162,False
+267,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3564,Yes,1,0,0.655,False
+269,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4425,No,2,0,0.766,True
+270,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,5265,No,3,0,0.053,False
+271,Research & Development,Manufacturing Director,36-45,Mid-high,0-1 yr,6553,No,3,0,0.196,False
+273,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,6261,No,4,0,0.104,False
+274,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4298,No,1,0,0.74,True
+275,Research & Development,Manufacturing Director,46-60,Mid-high,6-10 yrs,6804,Yes,4,0,0.032,False
+277,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3815,Yes,3,0,0.43,False
+281,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2741,Yes,4,0,0.692,True
+282,Research & Development,Healthcare Representative,36-45,Mid-high,0-1 yr,6673,Yes,1,1,0.776,True
+283,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7639,No,4,1,0.073,False
+284,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2328,Yes,2,0,0.476,False
+286,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2153,No,4,0,0.636,False
+287,Research & Development,Healthcare Representative,36-45,Low-mid,2-5 yrs,4876,No,4,0,0.151,False
+288,Research & Development,Healthcare Representative,46-60,Highest 25%,2-5 yrs,9396,No,1,0,0.077,False
+291,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,10400,No,4,1,0.293,False
+292,Research & Development,Manufacturing Director,26-35,Highest 25%,11+ yrs,8474,No,3,0,0.075,False
+293,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9981,No,3,0,0.176,False
+296,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,12490,No,2,0,0.061,False
+297,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2657,Yes,1,1,0.546,False
+298,Sales,Manager,36-45,Highest 25%,0-1 yr,13591,Yes,4,0,0.201,False
+299,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6696,No,1,1,0.878,True
+300,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2058,No,3,1,0.335,False
+302,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,8865,No,4,0,0.237,False
+303,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5940,No,1,0,0.127,False
+304,Research & Development,Laboratory Technician,36-45,Mid-high,11+ yrs,5914,No,2,0,0.153,False
+305,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2622,No,2,0,0.456,False
+306,Research & Development,Research Director,36-45,Highest 25%,6-10 yrs,12185,Yes,4,0,0.149,False
+307,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10609,No,3,0,0.055,False
+308,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4345,No,3,0,0.042,False
+309,Research & Development,Research Scientist,46-60,Lowest 25%,0-1 yr,2177,No,4,0,0.189,False
+311,Sales,Sales Representative,36-45,Lowest 25%,6-10 yrs,2793,No,4,0,0.47,False
+312,Sales,Sales Executive,26-35,Mid-high,11+ yrs,7918,No,4,0,0.189,False
+314,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8789,No,3,0,0.24,False
+315,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2389,Yes,4,1,0.743,True
+316,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,3212,No,4,0,0.543,False
+319,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19232,No,4,0,0.067,False
+321,Human Resources,Human Resources,46-60,Lowest 25%,2-5 yrs,2267,No,3,0,0.628,False
+323,Sales,Manager,46-60,Highest 25%,6-10 yrs,19517,No,4,0,0.016,False
+325,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2436,Yes,4,1,0.688,True
+327,Sales,Manager,36-45,Highest 25%,11+ yrs,16064,Yes,4,0,0.08,False
+328,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2707,No,1,1,0.567,False
+329,Sales,Manager,46-60,Highest 25%,11+ yrs,19068,Yes,3,0,0.564,False
+330,Sales,Sales Representative,26-35,Low-mid,2-5 yrs,3931,No,2,0,0.433,False
+331,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3730,Yes,3,1,0.679,True
+332,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2232,No,3,0,0.233,False
+333,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4465,No,4,0,0.205,False
+334,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3072,No,1,0,0.261,False
+335,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3319,No,4,0,0.342,False
+336,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19202,No,4,0,0.046,False
+337,Research & Development,Research Director,26-35,Highest 25%,2-5 yrs,13675,No,3,0,0.378,False
+338,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2911,No,4,0,0.214,False
+339,Research & Development,Manufacturing Director,26-35,Mid-high,11+ yrs,5957,No,1,0,0.24,False
+340,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3920,No,1,0,0.352,False
+341,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,6434,No,3,0,0.249,False
+342,Research & Development,Manufacturing Director,36-45,Highest 25%,0-1 yr,10048,No,3,1,0.251,False
+343,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10938,No,3,0,0.436,False
+346,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2340,No,4,0,0.178,False
+347,Research & Development,Research Scientist,36-45,Mid-high,2-5 yrs,6545,Yes,1,0,0.483,False
+349,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6931,No,4,0,0.161,False
+350,Research & Development,Manufacturing Director,18-25,Low-mid,2-5 yrs,4898,No,3,0,0.11,False
+351,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2593,Yes,1,0,0.687,True
+352,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19436,No,3,0,0.02,False
+353,Research & Development,Research Scientist,46-60,Lowest 25%,0-1 yr,2723,No,4,0,0.429,False
+355,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3479,No,2,1,0.777,True
+359,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2794,No,2,0,0.611,False
+361,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5249,No,4,0,0.087,False
+362,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2176,No,1,0,0.589,False
+363,Sales,Manager,46-60,Highest 25%,6-10 yrs,16872,Yes,2,0,0.778,True
+364,Research & Development,Laboratory Technician,26-35,Low-mid,0-1 yr,3485,No,3,1,0.591,False
+366,Sales,Sales Executive,26-35,Mid-high,0-1 yr,6644,No,2,0,0.363,False
+367,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5582,No,4,0,0.36,False
+369,Research & Development,Healthcare Representative,18-25,Low-mid,6-10 yrs,4000,No,1,0,0.039,False
+372,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,13496,Yes,4,0,0.153,False
+373,Research & Development,Laboratory Technician,36-45,Low-mid,11+ yrs,3210,No,4,0,0.076,False
+374,Research & Development,Manager,46-60,Highest 25%,11+ yrs,19045,Yes,1,0,0.192,False
+376,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,11849,Yes,2,1,0.51,False
+377,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2070,No,4,0,0.06,False
+378,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6502,No,4,0,0.167,False
+379,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,3230,No,3,0,0.312,False
+380,Research & Development,Research Director,36-45,Highest 25%,2-5 yrs,13603,Yes,4,0,0.113,False
+381,Research & Development,Manager,26-35,Highest 25%,6-10 yrs,11996,No,2,0,0.262,False
+382,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5605,Yes,1,0,0.78,True
+384,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6397,No,2,0,0.096,False
+385,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,19144,No,2,0,0.036,False
+386,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,17584,Yes,3,0,0.046,False
+387,Sales,Sales Executive,36-45,Low-mid,11+ yrs,4907,No,3,0,0.204,False
+388,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4554,No,4,0,0.176,False
+389,Research & Development,Laboratory Technician,46-60,Mid-high,6-10 yrs,5415,Yes,4,0,0.455,False
+390,Research & Development,Healthcare Representative,26-35,Low-mid,2-5 yrs,4741,Yes,1,0,0.884,True
+391,Research & Development,Research Scientist,36-45,Lowest 25%,11+ yrs,2115,No,4,0,0.079,False
+392,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3161,Yes,3,1,0.708,True
+393,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5745,No,4,0,0.257,False
+394,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2373,Yes,2,1,0.832,True
+395,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3310,No,4,0,0.091,False
+396,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,18665,Yes,1,0,0.7,True
+397,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,4485,No,2,0,0.72,True
+399,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2789,No,2,0,0.622,False
+401,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5828,Yes,4,1,0.82,True
+403,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2326,Yes,4,0,0.471,False
+404,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,13525,No,2,0,0.585,False
+405,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1420,No,3,1,0.499,False
+406,Sales,Sales Executive,26-35,Mid-high,11+ yrs,8020,No,2,0,0.164,False
+407,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3688,No,4,0,0.204,False
+408,Research & Development,Manufacturing Director,46-60,Mid-high,2-5 yrs,5482,No,2,0,0.196,False
+410,Sales,Manager,36-45,Highest 25%,11+ yrs,16015,No,2,0,0.076,False
+411,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1200,No,3,0,0.683,True
+412,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5661,No,1,0,0.122,False
+416,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6929,No,4,0,0.419,False
+417,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,9613,No,4,0,0.006,False
+419,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,5674,No,2,0,0.151,False
+420,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5484,No,3,0,0.127,False
+421,Research & Development,Research Director,36-45,Highest 25%,6-10 yrs,12061,No,2,0,0.249,False
+422,Research & Development,Healthcare Representative,46-60,Mid-high,2-5 yrs,5660,Yes,3,0,0.347,False
+423,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,4821,Yes,4,0,0.445,False
+424,Human Resources,Human Resources,26-35,Mid-high,2-5 yrs,6410,No,1,0,0.865,True
+425,Research & Development,Laboratory Technician,36-45,Mid-high,11+ yrs,5210,No,1,0,0.626,False
+426,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2695,Yes,4,0,0.544,False
+428,Research & Development,Manager,26-35,Highest 25%,6-10 yrs,11878,No,2,0,0.231,False
+429,Research & Development,Manager,36-45,Highest 25%,11+ yrs,17068,Yes,1,0,0.606,False
+430,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2455,No,4,0,0.233,False
+431,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,13964,Yes,3,0,0.357,False
+433,Research & Development,Research Scientist,46-60,Mid-high,6-10 yrs,4941,No,2,1,0.6,False
+434,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2478,Yes,2,0,0.669,False
+436,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5228,Yes,2,0,0.901,True
+437,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4478,Yes,3,0,0.48,False
+438,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7547,No,4,0,0.03,False
+439,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5055,No,4,0,0.204,False
+440,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3464,Yes,4,1,0.84,True
+441,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5775,No,4,0,0.033,False
+442,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,8943,No,3,0,0.156,False
+444,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19272,No,4,0,0.446,False
+445,Sales,Sales Executive,36-45,Mid-high,0-1 yr,5238,Yes,3,1,0.608,False
+446,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4682,No,4,0,0.507,False
+447,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,18300,No,3,0,0.038,False
+448,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,5257,No,3,0,0.396,False
+449,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6349,Yes,2,0,0.47,False
+450,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,4869,No,3,0,0.249,False
+451,Research & Development,Healthcare Representative,36-45,Highest 25%,0-1 yr,9985,No,1,0,0.366,False
+452,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3697,No,4,0,0.191,False
+453,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,7457,Yes,4,0,0.456,False
+454,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2119,Yes,1,1,0.819,True
+455,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3983,No,4,0,0.489,False
+456,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6118,No,3,0,0.117,False
+458,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6214,No,2,0,0.258,False
+460,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,6347,No,4,0,0.099,False
+461,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,11510,Yes,4,0,0.137,False
+462,Research & Development,Manufacturing Director,26-35,Mid-high,11+ yrs,7143,Yes,4,0,0.252,False
+463,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,8268,Yes,2,0,0.52,False
+464,Research & Development,Manufacturing Director,26-35,Mid-high,11+ yrs,8095,No,2,0,0.096,False
+465,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2904,No,4,0,0.173,False
+466,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,6032,Yes,2,0,0.631,False
+467,Sales,Sales Representative,46-60,Low-mid,0-1 yr,2976,No,3,0,0.745,True
+468,Research & Development,Research Director,36-45,Highest 25%,0-1 yr,15992,No,4,0,0.244,False
+469,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4649,No,3,0,0.082,False
+470,Human Resources,Human Resources,36-45,Lowest 25%,2-5 yrs,2696,Yes,3,0,0.641,False
+471,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2370,No,2,0,0.224,False
+473,Sales,Manager,46-60,Highest 25%,0-1 yr,12504,No,3,0,0.618,False
+474,Research & Development,Research Scientist,36-45,Mid-high,6-10 yrs,5974,Yes,1,0,0.305,False
+475,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4736,Yes,3,0,0.845,True
+476,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5296,No,3,0,0.143,False
+477,Research & Development,Healthcare Representative,36-45,Mid-high,0-1 yr,6781,No,4,0,0.15,False
+478,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2174,Yes,2,1,0.983,True
+479,Sales,Sales Executive,36-45,Mid-high,0-1 yr,6653,No,4,0,0.116,False
+481,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,9699,No,4,0,0.296,False
+482,Research & Development,Healthcare Representative,46-60,Mid-high,2-5 yrs,6755,No,3,0,0.079,False
+483,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2213,Yes,3,0,0.174,False
+484,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2610,No,4,0,0.521,False
+485,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2851,Yes,3,1,0.872,True
+486,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3452,No,1,0,0.38,False
+487,Research & Development,Manufacturing Director,46-60,Mid-high,0-1 yr,5258,No,3,0,0.149,False
+488,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9355,No,2,1,0.506,False
+491,Research & Development,Healthcare Representative,46-60,Highest 25%,2-5 yrs,10496,No,4,0,0.235,False
+492,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,6380,Yes,3,1,0.714,True
+493,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2657,Yes,2,0,0.579,False
+494,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2716,No,2,1,0.573,False
+495,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2201,No,4,0,0.338,False
+496,Research & Development,Healthcare Representative,26-35,Mid-high,0-1 yr,6540,No,2,0,0.336,False
+497,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3816,No,2,0,0.264,False
+498,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5253,No,4,0,0.173,False
+499,Research & Development,Healthcare Representative,46-60,Highest 25%,2-5 yrs,10965,No,3,0,0.307,False
+500,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,4936,No,4,0,0.098,False
+501,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2543,No,3,0,0.181,False
+502,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5304,Yes,4,1,0.786,True
+505,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,16659,Yes,4,0,0.052,False
+507,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4260,Yes,3,0,0.371,False
+508,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2476,No,2,0,0.743,True
+510,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3102,No,1,1,0.443,False
+511,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2244,No,2,0,0.587,False
+513,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7596,No,3,0,0.444,False
+514,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2285,Yes,4,1,0.896,True
+515,Research & Development,Laboratory Technician,36-45,Low-mid,11+ yrs,3034,No,1,0,0.274,False
+516,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5715,No,2,0,0.182,False
+517,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2576,No,1,0,0.496,False
+518,Research & Development,Manufacturing Director,36-45,Low-mid,0-1 yr,4197,Yes,2,0,0.463,False
+520,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,14336,No,2,0,0.101,False
+521,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3448,No,3,0,0.342,False
+522,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,19406,No,1,0,0.181,False
+523,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6538,No,3,0,0.34,False
+524,Research & Development,Manufacturing Director,26-35,Low-mid,11+ yrs,4306,No,1,0,0.175,False
+525,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2258,No,4,0,0.641,False
+526,Research & Development,Healthcare Representative,36-45,Low-mid,2-5 yrs,4522,Yes,3,0,0.381,False
+527,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4487,Yes,4,0,0.67,False
+529,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,4449,Yes,3,0,0.49,False
+530,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2218,No,1,0,0.517,False
+531,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19197,Yes,3,0,0.144,False
+532,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,13212,No,1,0,0.071,False
+533,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6577,No,3,0,0.559,False
+534,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,8392,No,1,0,0.179,False
+536,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4558,No,1,0,0.374,False
+538,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,4031,No,1,1,0.449,False
+543,Research & Development,Manufacturing Director,46-60,Mid-high,2-5 yrs,7969,Yes,3,0,0.177,False
+544,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2654,No,4,0,0.112,False
+546,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,16555,No,4,0,0.029,False
+547,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4556,No,3,0,0.552,False
+548,Research & Development,Manufacturing Director,26-35,Mid-high,2-5 yrs,6091,No,4,0,0.283,False
+549,Research & Development,Manager,46-60,Highest 25%,11+ yrs,19566,No,1,0,0.362,False
+550,Research & Development,Manufacturing Director,46-60,Low-mid,6-10 yrs,4810,No,3,0,0.049,False
+551,Research & Development,Healthcare Representative,36-45,Low-mid,6-10 yrs,4523,No,4,0,0.059,False
+554,Sales,Sales Representative,18-25,Low-mid,2-5 yrs,3202,Yes,2,1,0.916,True
+555,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2351,No,3,1,0.657,False
+556,Research & Development,Laboratory Technician,36-45,Lowest 25%,0-1 yr,1702,Yes,4,0,0.583,False
+558,Sales,Manager,36-45,Highest 25%,11+ yrs,18041,No,3,0,0.009,False
+560,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2886,No,4,0,0.249,False
+562,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2097,No,4,0,0.154,False
+564,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,11935,No,3,0,0.14,False
+565,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2546,No,2,1,0.764,True
+566,Human Resources,Human Resources,18-25,Lowest 25%,0-1 yr,2564,No,4,1,0.642,False
+567,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8412,No,1,0,0.253,False
+568,Sales,Manager,46-60,Highest 25%,0-1 yr,14118,No,4,0,0.332,False
+569,Research & Development,Manager,46-60,Highest 25%,11+ yrs,17046,No,3,0,0.495,False
+571,Research & Development,Laboratory Technician,26-35,Lowest 25%,11+ yrs,2564,No,4,0,0.216,False
+573,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,10266,No,1,0,0.543,False
+574,Research & Development,Manufacturing Director,46-60,Mid-high,2-5 yrs,5070,No,4,0,0.097,False
+575,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,17861,No,3,0,0.239,False
+577,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4230,No,3,0,0.589,False
+578,Research & Development,Laboratory Technician,46-60,Low-mid,0-1 yr,3780,No,3,0,0.394,False
+579,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2768,No,3,0,0.168,False
+580,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,9071,Yes,4,0,0.35,False
+581,Research & Development,Manufacturing Director,26-35,Highest 25%,11+ yrs,10648,No,2,0,0.017,False
+582,Research & Development,Manager,26-35,Highest 25%,6-10 yrs,13610,Yes,3,1,0.553,False
+584,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3408,No,4,1,0.559,False
+585,Sales,Sales Representative,26-35,Low-mid,2-5 yrs,2983,No,2,0,0.661,False
+586,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,7632,Yes,3,0,0.36,False
+587,Research & Development,Healthcare Representative,26-35,Highest 25%,0-1 yr,9824,No,3,1,0.579,False
+590,Human Resources,Human Resources,26-35,Highest 25%,2-5 yrs,9950,Yes,1,1,0.887,True
+591,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2093,No,3,0,0.472,False
+592,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9980,No,4,0,0.294,False
+593,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3894,No,3,1,0.789,True
+595,Sales,Sales Executive,46-60,Low-mid,6-10 yrs,4051,No,4,0,0.317,False
+597,Sales,Manager,46-60,Highest 25%,6-10 yrs,16835,No,2,0,0.119,False
+599,Sales,Sales Executive,36-45,Mid-high,11+ yrs,6230,No,4,0,0.096,False
+600,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4717,No,3,0,0.531,False
+601,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,13237,No,3,0,0.212,False
+602,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,3755,No,3,0,0.397,False
+604,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6582,Yes,4,0,0.462,False
+605,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,7406,Yes,1,0,0.334,False
+606,Sales,Sales Executive,36-45,Low-mid,6-10 yrs,4805,No,2,0,0.071,False
+608,Human Resources,Human Resources,26-35,Lowest 25%,6-10 yrs,2741,Yes,3,1,0.86,True
+611,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4262,No,4,0,0.24,False
+612,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,16184,No,3,0,0.072,False
+613,Sales,Manager,26-35,Highest 25%,2-5 yrs,11557,No,4,0,0.31,False
+614,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1878,Yes,2,1,0.92,True
+615,Sales,Sales Executive,36-45,Highest 25%,0-1 yr,10932,No,1,0,0.406,False
+616,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,6811,Yes,3,0,0.384,False
+618,Sales,Sales Executive,26-35,Low-mid,0-1 yr,4306,No,3,0,0.631,False
+620,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4859,No,3,0,0.285,False
+621,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5337,No,4,0,0.173,False
+622,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2340,Yes,4,1,0.98,True
+623,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,7491,No,4,0,0.21,False
+624,Research & Development,Healthcare Representative,46-60,Highest 25%,2-5 yrs,10527,No,3,0,0.214,False
+625,Sales,Manager,36-45,Highest 25%,11+ yrs,16595,No,1,0,0.189,False
+626,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,8834,No,2,0,0.223,False
+630,Research & Development,Research Scientist,46-60,Mid-high,6-10 yrs,5577,Yes,1,0,0.389,False
+631,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4707,No,3,1,0.143,False
+632,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2400,No,4,0,0.418,False
+634,Research & Development,Healthcare Representative,36-45,Highest 25%,0-1 yr,9824,No,3,0,0.047,False
+635,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,6447,No,2,0,0.542,False
+638,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,19502,Yes,3,0,0.036,False
+639,Research & Development,Research Scientist,18-25,Lowest 25%,6-10 yrs,2725,Yes,4,0,0.361,False
+641,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6272,No,2,0,0.288,False
+643,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2127,No,2,0,0.504,False
+644,Human Resources,Manager,46-60,Highest 25%,11+ yrs,18200,No,2,0,0.469,False
+645,Sales,Sales Representative,18-25,Lowest 25%,6-10 yrs,2096,No,3,0,0.58,False
+647,Research & Development,Laboratory Technician,18-25,Lowest 25%,6-10 yrs,2886,Yes,3,1,0.691,True
+648,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2033,No,1,1,0.843,True
+649,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3622,Yes,4,0,0.375,False
+650,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4233,No,1,1,0.68,True
+652,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3681,No,4,0,0.763,True
+653,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5460,No,4,0,0.069,False
+655,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2187,No,3,0,0.124,False
+656,Sales,Sales Executive,36-45,Highest 25%,2-5 yrs,9602,Yes,3,0,0.587,False
+657,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2836,No,2,0,0.386,False
+659,Research & Development,Healthcare Representative,36-45,Low-mid,6-10 yrs,4089,No,4,0,0.105,False
+661,Research & Development,Research Director,36-45,Highest 25%,0-1 yr,16627,Yes,4,0,0.379,False
+662,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2619,No,1,0,0.539,False
+663,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,5679,Yes,3,0,0.606,False
+664,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,15402,No,1,0,0.132,False
+665,Human Resources,Human Resources,36-45,Mid-high,2-5 yrs,5985,No,3,0,0.59,False
+666,Sales,Sales Representative,26-35,Lowest 25%,6-10 yrs,2579,Yes,3,0,0.706,True
+667,Sales,Sales Representative,26-35,Low-mid,2-5 yrs,3041,No,1,1,0.437,False
+669,Sales,Sales Representative,18-25,Low-mid,2-5 yrs,3447,No,3,0,0.754,True
+671,Research & Development,Manager,36-45,Highest 25%,2-5 yrs,19513,Yes,4,0,0.077,False
+675,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2773,No,3,0,0.276,False
+677,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,7104,No,3,0,0.396,False
+679,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,6322,Yes,4,0,0.393,False
+680,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2083,No,3,0,0.459,False
+682,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,8381,No,1,0,0.454,False
+683,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2691,No,4,0,0.074,False
+684,Sales,Sales Executive,36-45,Low-mid,0-1 yr,4286,No,1,1,0.532,False
+686,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2659,Yes,4,0,0.498,False
+689,Research & Development,Manufacturing Director,36-45,Highest 25%,6-10 yrs,9434,No,3,0,0.076,False
+690,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5561,No,3,0,0.357,False
+691,Research & Development,Research Scientist,26-35,Mid-high,11+ yrs,6646,No,4,0,0.352,False
+692,Research & Development,Healthcare Representative,26-35,Mid-high,11+ yrs,7725,No,4,0,0.06,False
+698,Human Resources,Human Resources,46-60,Highest 25%,6-10 yrs,10725,No,2,0,0.349,False
+699,Research & Development,Manufacturing Director,36-45,Highest 25%,2-5 yrs,8847,Yes,2,0,0.54,False
+700,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2045,No,4,0,0.494,False
+701,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1009,Yes,3,1,0.437,False
+702,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3348,Yes,1,1,0.876,True
+704,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,1281,No,3,0,0.176,False
+705,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2819,No,1,0,0.274,False
+707,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4851,No,2,0,0.1,False
+709,Sales,Sales Executive,36-45,Low-mid,6-10 yrs,4028,No,4,0,0.18,False
+710,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2720,No,4,0,0.097,False
+712,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,8120,No,2,0,0.405,False
+714,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4647,Yes,4,0,0.148,False
+715,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,4680,No,4,0,0.151,False
+716,Research & Development,Laboratory Technician,46-60,Low-mid,11+ yrs,3221,Yes,3,0,0.255,False
+717,Research & Development,Healthcare Representative,26-35,Highest 25%,6-10 yrs,8621,No,2,0,0.192,False
+720,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4577,No,3,1,0.812,True
+721,Research & Development,Healthcare Representative,36-45,Low-mid,11+ yrs,4553,No,3,0,0.345,False
+722,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5396,No,4,0,0.131,False
+723,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,6796,Yes,3,1,0.84,True
+724,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7625,No,4,0,0.038,False
+725,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,7412,No,1,0,0.078,False
+727,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,11159,No,4,0,0.035,False
+728,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,4960,No,1,0,0.173,False
+729,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10475,Yes,1,0,0.393,False
+730,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,14814,No,3,0,0.016,False
+731,Human Resources,Manager,36-45,Highest 25%,11+ yrs,19141,No,4,0,0.312,False
+732,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,5405,No,1,0,0.844,True
+733,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,8793,No,1,0,0.118,False
+734,Human Resources,Manager,36-45,Highest 25%,11+ yrs,19189,No,3,0,0.104,False
+738,Sales,Sales Representative,46-60,Low-mid,2-5 yrs,3875,No,2,0,0.646,False
+741,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2216,Yes,2,1,0.751,True
+742,Research & Development,Research Director,36-45,Highest 25%,6-10 yrs,11713,No,1,0,0.174,False
+743,Research & Development,Manufacturing Director,36-45,Mid-high,0-1 yr,7861,Yes,3,0,0.35,False
+744,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3708,No,3,0,0.71,True
+746,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,13770,Yes,3,0,0.716,True
+747,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5304,No,4,0,0.477,False
+749,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2642,No,3,0,0.405,False
+752,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2759,Yes,3,1,0.728,True
+754,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6804,No,4,0,0.306,False
+757,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,6142,No,3,0,0.488,False
+758,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2500,No,1,0,0.5,False
+760,Human Resources,Human Resources,36-45,Mid-high,6-10 yrs,6389,No,2,0,0.402,False
+762,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,11103,No,4,0,0.135,False
+763,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2342,Yes,4,0,0.545,False
+764,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,6811,No,1,0,0.439,False
+766,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2297,No,2,0,0.407,False
+769,Research & Development,Laboratory Technician,46-60,Lowest 25%,2-5 yrs,2450,No,4,0,0.093,False
+771,Research & Development,Healthcare Representative,26-35,Mid-high,0-1 yr,5093,No,1,0,0.06,False
+772,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5309,No,4,0,0.294,False
+773,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3057,Yes,3,0,0.739,True
+775,Research & Development,Manufacturing Director,26-35,Mid-high,0-1 yr,5121,No,1,0,0.371,False
+776,Sales,Manager,46-60,Highest 25%,11+ yrs,16856,No,1,0,0.254,False
+780,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2686,Yes,4,1,0.321,False
+781,Sales,Sales Executive,18-25,Mid-high,6-10 yrs,6180,No,4,0,0.275,False
+783,Sales,Sales Representative,36-45,Mid-high,6-10 yrs,6632,No,3,0,0.878,True
+784,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,3505,No,3,0,0.254,False
+785,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,6397,Yes,3,1,0.838,True
+786,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6274,No,4,0,0.086,False
+787,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,19859,Yes,1,1,0.096,False
+789,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7587,No,1,0,0.281,False
+791,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,4258,No,4,0,0.086,False
+792,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4364,No,4,0,0.849,True
+793,Research & Development,Healthcare Representative,26-35,Low-mid,6-10 yrs,4335,No,3,0,0.424,False
+796,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5326,No,1,1,0.768,True
+797,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3280,No,4,0,0.139,False
+799,Research & Development,Manufacturing Director,46-60,Mid-high,2-5 yrs,5485,Yes,1,0,0.672,False
+800,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4342,No,4,0,0.334,False
+802,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2782,Yes,1,0,0.557,False
+803,Research & Development,Manufacturing Director,36-45,Mid-high,11+ yrs,5980,Yes,1,0,0.705,True
+804,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,4381,No,1,0,0.438,False
+805,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2572,No,4,0,0.52,False
+806,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3833,No,3,0,0.22,False
+807,Research & Development,Healthcare Representative,36-45,Low-mid,6-10 yrs,4244,No,2,0,0.063,False
+808,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6500,No,1,0,0.571,False
+809,Research & Development,Manager,36-45,Highest 25%,11+ yrs,18430,No,4,0,0.272,False
+811,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1601,Yes,1,1,0.44,False
+812,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2694,No,2,0,0.221,False
+813,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,3149,No,3,0,0.287,False
+815,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,17639,No,3,0,0.038,False
+816,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2319,Yes,1,1,0.85,True
+817,Research & Development,Research Director,26-35,Highest 25%,11+ yrs,11691,No,3,0,0.046,False
+819,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5324,No,1,1,0.769,True
+820,Research & Development,Manager,46-60,Highest 25%,11+ yrs,16752,Yes,4,0,0.166,False
+823,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5228,No,2,0,0.136,False
+824,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2700,No,3,0,0.052,False
+825,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,19246,Yes,2,1,0.255,False
+826,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2506,No,3,0,0.136,False
+827,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,6062,Yes,4,0,0.364,False
+828,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,4382,No,3,1,0.304,False
+829,Human Resources,Human Resources,36-45,Lowest 25%,2-5 yrs,2143,No,2,0,0.576,False
+830,Research & Development,Manufacturing Director,26-35,Mid-high,11+ yrs,6162,No,3,0,0.08,False
+832,Research & Development,Laboratory Technician,36-45,Mid-high,0-1 yr,5094,No,3,0,0.775,True
+833,Research & Development,Manufacturing Director,26-35,Mid-high,0-1 yr,6877,Yes,4,0,0.431,False
+834,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2274,No,3,0,0.426,False
+836,Research & Development,Manufacturing Director,36-45,Low-mid,6-10 yrs,4434,No,2,0,0.306,False
+837,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,6288,No,1,0,0.723,True
+838,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2553,No,4,0,0.422,False
+840,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,7654,No,4,1,0.074,False
+842,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5160,No,4,1,0.361,False
+843,Research & Development,Research Director,36-45,Highest 25%,2-5 yrs,17159,No,1,0,0.118,False
+844,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,12808,Yes,4,0,0.222,False
+845,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,10221,No,3,0,0.076,False
+846,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4779,Yes,2,0,0.87,True
+847,Human Resources,Human Resources,26-35,Low-mid,2-5 yrs,3737,No,4,0,0.228,False
+848,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2366,Yes,3,1,0.514,False
+850,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,1706,No,4,0,0.027,False
+851,Sales,Manager,46-60,Highest 25%,11+ yrs,16307,No,3,0,0.115,False
+852,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5933,No,2,0,0.362,False
+854,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,3424,No,1,0,0.621,False
+855,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4037,No,1,0,0.139,False
+856,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2559,No,1,0,0.665,False
+857,Sales,Sales Executive,36-45,Mid-high,11+ yrs,6201,Yes,4,0,0.182,False
+859,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4403,No,4,0,0.334,False
+861,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3761,No,4,0,0.51,False
+862,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,10934,Yes,4,0,0.593,False
+864,Sales,Sales Executive,36-45,Highest 25%,2-5 yrs,10761,Yes,1,0,0.511,False
+865,Research & Development,Research Scientist,26-35,Mid-high,2-5 yrs,5175,No,3,0,0.175,False
+867,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,13826,No,4,0,0.117,False
+868,Sales,Sales Executive,36-45,Mid-high,0-1 yr,6334,No,3,0,0.324,False
+869,Human Resources,Human Resources,26-35,Mid-high,2-5 yrs,4936,No,4,0,0.191,False
+872,Research & Development,Manufacturing Director,18-25,Low-mid,2-5 yrs,4775,No,4,0,0.249,False
+874,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2818,Yes,4,0,0.529,False
+875,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2515,Yes,4,0,0.648,False
+878,Human Resources,Human Resources,36-45,Lowest 25%,2-5 yrs,2342,No,1,0,0.511,False
+879,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4194,Yes,1,0,0.751,True
+880,Research & Development,Manufacturing Director,26-35,Highest 25%,11+ yrs,10685,Yes,3,0,0.17,False
+881,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2022,Yes,2,1,0.869,True
+882,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2314,No,4,0,0.16,False
+885,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4256,No,1,0,0.772,True
+887,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,3580,No,1,0,0.376,False
+888,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3162,No,4,0,0.41,False
+889,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6524,No,2,0,0.567,False
+893,Sales,Sales Representative,36-45,Lowest 25%,2-5 yrs,2899,No,2,0,0.653,False
+894,Research & Development,Laboratory Technician,36-45,Mid-high,2-5 yrs,5231,Yes,4,0,0.345,False
+895,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2356,Yes,4,0,0.248,False
+896,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2800,Yes,3,1,0.678,False
+897,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,11836,No,4,0,0.179,False
+899,Research & Development,Manufacturing Director,26-35,Highest 25%,11+ yrs,10903,No,2,0,0.572,False
+900,Sales,Sales Representative,36-45,Low-mid,2-5 yrs,2973,No,4,0,0.615,False
+901,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,14275,No,4,0,0.041,False
+902,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5562,No,4,0,0.245,False
+903,Sales,Sales Executive,46-60,Low-mid,6-10 yrs,4537,Yes,4,0,0.518,False
+904,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7642,Yes,2,0,0.706,True
+905,Research & Development,Manager,46-60,Highest 25%,11+ yrs,17924,No,1,0,0.351,False
+909,Human Resources,Human Resources,36-45,Mid-high,2-5 yrs,5204,No,4,0,0.123,False
+910,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2277,Yes,2,0,0.443,False
+911,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2795,Yes,4,1,0.9,True
+912,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2532,No,4,0,0.266,False
+913,Research & Development,Research Scientist,36-45,Lowest 25%,6-10 yrs,2559,Yes,1,0,0.888,True
+916,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4908,No,4,0,0.465,False
+918,Research & Development,Laboratory Technician,46-60,Lowest 25%,0-1 yr,2380,Yes,4,1,0.764,True
+920,Research & Development,Manufacturing Director,36-45,Low-mid,0-1 yr,4765,No,2,0,0.554,False
+922,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2044,No,3,1,0.519,False
+923,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2693,No,4,1,0.231,False
+924,Research & Development,Healthcare Representative,36-45,Mid-high,11+ yrs,6586,Yes,4,0,0.164,False
+925,Sales,Sales Representative,46-60,Low-mid,2-5 yrs,3294,Yes,4,0,0.814,True
+926,Research & Development,Manufacturing Director,18-25,Low-mid,2-5 yrs,4171,Yes,3,1,0.349,False
+927,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2778,Yes,4,1,0.837,True
+930,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2377,No,3,0,0.281,False
+932,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2404,Yes,1,1,0.888,True
+933,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2318,No,3,0,0.305,False
+934,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2008,No,2,0,0.492,False
+936,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6244,No,3,0,0.449,False
+939,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2799,Yes,1,0,0.744,True
+940,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,10552,Yes,2,0,0.463,False
+941,Sales,Sales Representative,26-35,Lowest 25%,6-10 yrs,2329,No,3,0,0.652,False
+942,Research & Development,Healthcare Representative,26-35,Low-mid,6-10 yrs,4014,Yes,4,0,0.16,False
+944,Research & Development,Laboratory Technician,46-60,Mid-high,11+ yrs,7403,No,2,0,0.43,False
+945,Research & Development,Research Scientist,46-60,Lowest 25%,0-1 yr,2259,No,3,0,0.199,False
+947,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6932,No,3,0,0.165,False
+949,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,4678,No,4,0,0.182,False
+950,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,13582,No,1,0,0.059,False
+951,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2332,No,2,0,0.492,False
+952,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2413,Yes,2,1,0.834,True
+954,Sales,Sales Executive,36-45,Highest 25%,0-1 yr,9705,No,2,0,0.742,True
+956,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4294,No,1,0,0.372,False
+957,Research & Development,Laboratory Technician,36-45,Low-mid,11+ yrs,4721,Yes,1,0,0.302,False
+958,Research & Development,Laboratory Technician,36-45,Lowest 25%,11+ yrs,2519,No,3,0,0.093,False
+959,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2121,Yes,2,1,0.898,True
+960,Research & Development,Laboratory Technician,18-25,Low-mid,0-1 yr,2973,No,1,1,0.864,True
+961,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5855,Yes,4,0,0.329,False
+964,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,3617,Yes,2,0,0.677,False
+966,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6725,No,1,0,0.275,False
+967,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10325,Yes,4,1,0.29,False
+969,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,6949,No,4,0,0.28,False
+970,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10609,No,3,1,0.875,True
+972,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,4447,No,2,0,0.112,False
+974,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2157,No,4,0,0.709,True
+975,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4601,No,3,0,0.484,False
+976,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,17099,No,4,0,0.02,False
+977,Research & Development,Research Scientist,46-60,Lowest 25%,0-1 yr,2479,No,3,1,0.38,False
+981,Sales,Manager,46-60,Highest 25%,11+ yrs,14852,No,3,0,0.213,False
+982,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7264,No,3,0,0.418,False
+983,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5666,Yes,4,0,0.786,True
+984,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7823,No,4,0,0.036,False
+985,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7880,No,3,0,0.059,False
+986,Sales,Sales Executive,36-45,Highest 25%,0-1 yr,13194,Yes,2,1,0.289,False
+987,Research & Development,Manufacturing Director,46-60,Mid-high,11+ yrs,5067,Yes,3,0,0.261,False
+990,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5079,No,4,0,0.102,False
+991,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2321,Yes,1,1,0.757,True
+992,Sales,Manager,26-35,Highest 25%,6-10 yrs,17444,No,3,0,0.152,False
+994,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2404,Yes,1,1,0.799,True
+995,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3452,No,4,0,0.309,False
+996,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2270,No,4,0,0.08,False
+997,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,17399,No,4,0,0.028,False
+998,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5488,Yes,2,0,0.465,False
+999,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19419,No,3,0,0.025,False
+1001,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2811,No,2,0,0.831,True
+1002,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,3633,Yes,1,0,0.316,False
+1003,Sales,Sales Executive,46-60,Low-mid,6-10 yrs,4163,Yes,4,0,0.468,False
+1004,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2132,Yes,3,1,0.904,True
+1005,Research & Development,Manufacturing Director,46-60,Highest 25%,11+ yrs,13973,Yes,3,0,0.063,False
+1006,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2684,No,3,0,0.402,False
+1007,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,10845,No,3,0,0.072,False
+1009,Research & Development,Manufacturing Director,18-25,Low-mid,2-5 yrs,4377,No,3,0,0.16,False
+1010,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3743,Yes,2,1,0.779,True
+1011,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4148,No,1,0,0.422,False
+1012,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1051,No,4,0,0.239,False
+1013,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,10739,No,3,0,0.13,False
+1014,Research & Development,Healthcare Representative,26-35,Highest 25%,11+ yrs,10388,Yes,3,0,0.61,False
+1015,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,11416,Yes,1,0,0.071,False
+1016,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2600,Yes,1,1,0.844,True
+1017,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2422,No,2,1,0.758,True
+1018,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,5472,No,4,0,0.074,False
+1019,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2451,No,1,0,0.87,True
+1022,Research & Development,Healthcare Representative,46-60,Low-mid,2-5 yrs,4240,No,3,0,0.304,False
+1024,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,10999,No,3,0,0.06,False
+1025,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,5003,No,3,0,0.184,False
+1026,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,12742,No,4,0,0.127,False
+1027,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4227,No,4,0,0.21,False
+1028,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3917,No,4,0,0.421,False
+1029,Sales,Manager,36-45,Highest 25%,0-1 yr,18303,No,3,0,0.157,False
+1030,Research & Development,Laboratory Technician,46-60,Lowest 25%,0-1 yr,2380,No,4,0,0.538,False
+1032,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,13726,Yes,4,0,0.196,False
+1033,Research & Development,Healthcare Representative,36-45,Low-mid,0-1 yr,4777,No,2,1,0.776,True
+1034,Research & Development,Healthcare Representative,46-60,Mid-high,6-10 yrs,6385,Yes,2,0,0.378,False
+1035,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19973,No,3,0,0.013,False
+1036,Sales,Sales Executive,36-45,Mid-high,0-1 yr,6861,Yes,4,0,0.639,False
+1037,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,4969,No,1,1,0.732,True
+1038,Sales,Manager,46-60,Highest 25%,11+ yrs,19845,No,4,1,0.105,False
+1039,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,13320,Yes,4,0,0.136,False
+1040,Sales,Sales Executive,46-60,Mid-high,11+ yrs,6347,No,3,0,0.035,False
+1042,Research & Development,Laboratory Technician,36-45,Lowest 25%,11+ yrs,2743,No,1,1,0.465,False
+1043,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,10880,Yes,1,0,0.699,True
+1044,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2342,No,4,0,0.508,False
+1045,Sales,Manager,36-45,Highest 25%,6-10 yrs,17650,No,4,0,0.039,False
+1046,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4025,No,3,0,0.559,False
+1047,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,9725,No,4,0,0.136,False
+1048,Sales,Manager,46-60,Highest 25%,6-10 yrs,11904,Yes,4,0,0.591,False
+1049,Human Resources,Human Resources,36-45,Lowest 25%,6-10 yrs,2177,No,2,0,0.703,True
+1050,Sales,Sales Executive,46-60,Mid-high,11+ yrs,7525,No,2,0,0.402,False
+1052,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,4834,No,3,1,0.647,False
+1053,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2042,Yes,1,1,0.899,True
+1055,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2220,Yes,3,0,0.629,False
+1056,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,1052,No,2,0,0.463,False
+1060,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2821,No,3,0,0.288,False
+1061,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,19237,Yes,3,0,0.181,False
+1062,Research & Development,Healthcare Representative,36-45,Low-mid,2-5 yrs,4107,No,2,0,0.295,False
+1066,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,8396,No,1,0,0.559,False
+1068,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2007,No,3,0,0.266,False
+1069,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,19627,No,4,0,0.025,False
+1070,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,10686,No,3,0,0.513,False
+1071,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,2942,No,3,0,0.181,False
+1073,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,8858,No,4,0,0.34,False
+1074,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,16756,No,1,0,0.084,False
+1076,Sales,Sales Executive,36-45,Highest 25%,0-1 yr,10798,No,4,0,0.318,False
+1077,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2323,Yes,4,1,0.785,True
+1079,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1416,No,1,1,0.725,True
+1080,Research & Development,Research Scientist,46-60,Low-mid,11+ yrs,4615,Yes,1,0,0.3,False
+1081,Research & Development,Research Scientist,46-60,Lowest 25%,6-10 yrs,2461,Yes,3,1,0.264,False
+1082,Research & Development,Healthcare Representative,26-35,Highest 25%,6-10 yrs,8722,No,1,1,0.299,False
+1083,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3955,No,1,0,0.648,False
+1084,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,9957,No,1,0,0.307,False
+1085,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3376,No,3,0,0.137,False
+1088,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,8823,No,3,0,0.093,False
+1092,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10322,No,4,0,0.426,False
+1094,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4621,No,3,0,0.156,False
+1096,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,10976,No,2,0,0.056,False
+1097,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3660,No,3,0,0.099,False
+1098,Human Resources,Human Resources,36-45,Highest 25%,11+ yrs,10482,No,1,1,0.407,False
+1099,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,7119,No,4,0,0.095,False
+1100,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9582,Yes,1,1,0.473,False
+1101,Research & Development,Research Scientist,26-35,Low-mid,11+ yrs,4508,No,3,1,0.448,False
+1102,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2207,No,3,0,0.402,False
+1103,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,7756,No,4,0,0.277,False
+1105,Sales,Sales Executive,36-45,Mid-high,0-1 yr,6694,Yes,4,0,0.256,False
+1106,Research & Development,Laboratory Technician,18-25,Low-mid,6-10 yrs,3691,Yes,4,1,0.475,False
+1107,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2377,No,3,1,0.749,True
+1108,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2313,Yes,2,1,0.964,True
+1109,Research & Development,Manager,36-45,Highest 25%,11+ yrs,17665,No,1,0,0.177,False
+1111,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2596,No,2,1,0.742,True
+1113,Sales,Sales Executive,46-60,Low-mid,0-1 yr,4728,Yes,3,1,0.578,False
+1114,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4302,No,2,0,0.281,False
+1115,Research & Development,Research Scientist,26-35,Low-mid,0-1 yr,2979,No,4,0,0.054,False
+1116,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,16885,No,4,0,0.023,False
+1117,Sales,Sales Executive,36-45,Mid-high,11+ yrs,5593,No,3,0,0.079,False
+1118,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,10445,No,2,0,0.245,False
+1119,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,8740,Yes,3,0,0.372,False
+1120,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2514,No,4,0,0.274,False
+1121,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,7655,No,2,0,0.017,False
+1124,Sales,Manager,46-60,Highest 25%,11+ yrs,17465,No,3,0,0.154,False
+1125,Sales,Sales Executive,36-45,Mid-high,0-1 yr,7351,No,2,0,0.584,False
+1126,Research & Development,Manufacturing Director,36-45,Highest 25%,6-10 yrs,10820,No,1,0,0.415,False
+1127,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,12169,No,4,1,0.111,False
+1128,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19626,No,3,0,0.083,False
+1131,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2070,Yes,2,0,0.572,False
+1132,Research & Development,Laboratory Technician,36-45,Mid-high,2-5 yrs,6782,No,2,0,0.466,False
+1133,Research & Development,Manufacturing Director,36-45,Mid-high,11+ yrs,7779,No,4,0,0.15,False
+1135,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2791,No,4,0,0.462,False
+1136,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3201,No,2,0,0.534,False
+1137,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,4968,No,4,0,0.248,False
+1138,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,13120,No,2,0,0.314,False
+1140,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4033,No,3,0,0.267,False
+1143,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3291,No,2,0,0.215,False
+1148,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,4272,No,4,0,0.723,True
+1150,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,5056,Yes,4,0,0.514,False
+1152,Human Resources,Human Resources,36-45,Lowest 25%,6-10 yrs,2844,No,3,0,0.192,False
+1154,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2703,Yes,3,0,0.648,False
+1156,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1904,No,3,1,0.407,False
+1157,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,8224,Yes,1,1,0.826,True
+1158,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,4766,Yes,4,0,0.754,True
+1160,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2610,No,3,1,0.487,False
+1161,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,5731,No,4,0,0.29,False
+1162,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2539,No,3,0,0.346,False
+1163,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5714,No,3,0,0.35,False
+1164,Human Resources,Human Resources,26-35,Low-mid,2-5 yrs,4323,No,3,0,0.563,False
+1165,Sales,Sales Executive,26-35,Mid-high,11+ yrs,7336,No,1,1,0.323,False
+1166,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,13499,No,3,0,0.25,False
+1167,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,13758,Yes,1,1,0.816,True
+1171,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5155,No,1,0,0.583,False
+1172,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2258,No,3,0,0.505,False
+1173,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3597,No,2,0,0.686,True
+1175,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2515,Yes,4,1,0.655,False
+1177,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4420,No,4,0,0.093,False
+1179,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6578,No,3,0,0.458,False
+1180,Research & Development,Research Scientist,36-45,Low-mid,0-1 yr,4422,Yes,4,0,0.795,True
+1182,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,10274,No,2,0,0.103,False
+1184,Research & Development,Healthcare Representative,26-35,Mid-high,11+ yrs,5343,No,1,0,0.165,False
+1185,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2376,No,4,0,0.482,False
+1188,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5346,No,3,1,0.896,True
+1190,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2827,No,1,0,0.233,False
+1191,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,19943,No,1,0,0.108,False
+1192,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3131,No,4,0,0.112,False
+1193,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2552,No,1,0,0.366,False
+1195,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4477,Yes,3,0,0.588,False
+1196,Research & Development,Manufacturing Director,36-45,Mid-high,11+ yrs,6474,No,4,0,0.093,False
+1198,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3033,No,3,0,0.758,True
+1200,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,2936,Yes,3,1,0.338,False
+1201,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,18606,No,3,0,0.009,False
+1202,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2168,Yes,4,0,0.748,True
+1203,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2853,Yes,4,1,0.542,False
+1204,Sales,Manager,46-60,Highest 25%,11+ yrs,17048,No,1,0,0.693,True
+1206,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2290,No,3,0,0.281,False
+1207,Human Resources,Human Resources,26-35,Low-mid,2-5 yrs,3600,No,3,0,0.264,False
+1210,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2107,No,1,1,0.788,True
+1211,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4115,No,1,0,0.293,False
+1212,Sales,Sales Executive,36-45,Low-mid,0-1 yr,4327,No,2,0,0.379,False
+1215,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,17856,No,1,0,0.015,False
+1216,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3196,No,1,0,0.333,False
+1217,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,19081,No,2,0,0.05,False
+1218,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8966,Yes,1,0,0.157,False
+1219,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2210,No,2,1,0.499,False
+1220,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4539,No,3,0,0.545,False
+1221,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2741,No,3,0,0.221,False
+1224,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3491,No,3,0,0.115,False
+1225,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,4541,No,4,0,0.148,False
+1226,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2678,No,4,0,0.505,False
+1228,Research & Development,Manufacturing Director,46-60,Mid-high,6-10 yrs,7379,No,4,0,0.088,False
+1231,Human Resources,Human Resources,36-45,Mid-high,2-5 yrs,6272,No,1,0,0.124,False
+1233,Sales,Sales Executive,46-60,Mid-high,11+ yrs,5220,Yes,4,0,0.271,False
+1234,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2743,No,2,0,0.694,True
+1235,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,4998,Yes,3,0,0.221,False
+1237,Research & Development,Manufacturing Director,36-45,Highest 25%,6-10 yrs,10252,Yes,1,0,0.759,True
+1238,Research & Development,Research Scientist,26-35,Lowest 25%,11+ yrs,2781,No,4,0,0.114,False
+1239,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6852,No,2,0,0.854,True
+1240,Sales,Sales Executive,18-25,Mid-high,2-5 yrs,4950,No,4,0,0.249,False
+1241,Research & Development,Research Scientist,26-35,Low-mid,11+ yrs,3579,Yes,2,0,0.288,False
+1242,Research & Development,Research Director,36-45,Highest 25%,0-1 yr,13191,Yes,1,0,0.657,False
+1243,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,10377,Yes,4,0,0.253,False
+1244,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2235,Yes,1,0,0.524,False
+1245,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,10502,No,3,0,0.066,False
+1246,Research & Development,Research Scientist,36-45,Lowest 25%,6-10 yrs,2011,No,4,0,0.115,False
+1248,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1859,Yes,2,1,0.799,True
+1249,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3760,No,4,0,0.069,False
+1250,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,17779,No,4,0,0.005,False
+1251,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,6833,Yes,1,0,0.52,False
+1252,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,6812,No,1,0,0.252,False
+1254,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5171,No,4,0,0.337,False
+1255,Research & Development,Research Director,36-45,Highest 25%,6-10 yrs,19740,No,4,0,0.02,False
+1256,Research & Development,Manager,46-60,Highest 25%,0-1 yr,18711,No,3,0,0.049,False
+1257,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,3692,No,2,0,0.297,False
+1258,Research & Development,Laboratory Technician,46-60,Lowest 25%,0-1 yr,2559,No,2,0,0.592,False
+1259,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2517,No,3,0,0.099,False
+1260,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,6623,Yes,4,0,0.306,False
+1263,Research & Development,Research Director,46-60,Highest 25%,0-1 yr,18265,No,4,0,0.027,False
+1264,Research & Development,Research Director,26-35,Highest 25%,6-10 yrs,16124,No,4,0,0.023,False
+1265,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2585,No,3,0,0.336,False
+1267,Sales,Manager,36-45,Highest 25%,11+ yrs,18213,No,2,0,0.075,False
+1268,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8380,Yes,3,0,0.059,False
+1269,Research & Development,Research Scientist,18-25,Low-mid,0-1 yr,2994,Yes,4,0,0.682,True
+1270,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1223,No,3,0,0.157,False
+1273,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1118,Yes,4,1,0.951,True
+1275,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2875,Yes,4,0,0.588,False
+1277,Sales,Manager,36-45,Highest 25%,11+ yrs,18824,Yes,2,1,0.453,False
+1278,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,13577,Yes,2,0,0.574,False
+1279,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2625,No,3,1,0.927,True
+1280,Sales,Manager,46-60,Highest 25%,11+ yrs,18789,No,2,0,0.09,False
+1281,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4538,Yes,1,0,0.765,True
+1282,Sales,Manager,46-60,Highest 25%,11+ yrs,19847,Yes,2,0,0.551,False
+1283,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,10512,No,4,0,0.055,False
+1285,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,4444,No,2,0,0.31,False
+1286,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2154,Yes,3,0,0.719,True
+1288,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19190,No,1,0,0.036,False
+1289,Human Resources,Human Resources,26-35,Low-mid,6-10 yrs,4490,No,2,0,0.107,False
+1291,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3506,Yes,3,0,0.515,False
+1292,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2372,Yes,2,0,0.577,False
+1293,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10231,No,4,0,0.331,False
+1294,Research & Development,Manufacturing Director,36-45,Mid-high,11+ yrs,5410,Yes,2,0,0.318,False
+1295,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7978,No,4,1,0.078,False
+1296,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3867,Yes,4,0,0.798,True
+1297,Research & Development,Laboratory Technician,46-60,Lowest 25%,6-10 yrs,2838,No,3,0,0.76,True
+1298,Research & Development,Manufacturing Director,26-35,Low-mid,6-10 yrs,4695,Yes,3,0,0.215,False
+1299,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3339,Yes,3,1,0.742,True
+1301,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2080,No,1,0,0.634,False
+1303,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2096,No,2,0,0.291,False
+1304,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6209,No,4,0,0.023,False
+1306,Research & Development,Manager,36-45,Highest 25%,0-1 yr,18061,No,2,0,0.201,False
+1307,Research & Development,Manager,36-45,Highest 25%,11+ yrs,17123,Yes,2,0,0.782,True
+1308,Research & Development,Research Scientist,46-60,Lowest 25%,2-5 yrs,2372,No,3,0,0.316,False
+1309,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4883,No,3,1,0.15,False
+1310,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3904,No,1,1,0.549,False
+1311,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4627,No,4,0,0.687,True
+1312,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7094,No,3,0,0.162,False
+1314,Human Resources,Human Resources,46-60,Low-mid,6-10 yrs,3423,No,1,0,0.318,False
+1315,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,6674,No,4,0,0.068,False
+1317,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,16880,Yes,1,0,0.392,False
+1318,Sales,Sales Executive,36-45,Highest 25%,2-5 yrs,9094,Yes,2,1,0.845,True
+1319,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,8446,Yes,2,1,0.829,True
+1321,Research & Development,Manager,26-35,Highest 25%,6-10 yrs,11916,Yes,1,0,0.324,False
+1322,Research & Development,Manufacturing Director,36-45,Low-mid,6-10 yrs,4534,No,3,0,0.174,False
+1324,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9852,Yes,3,0,0.208,False
+1329,Sales,Sales Executive,36-45,Mid-high,11+ yrs,6151,No,2,0,0.826,True
+1331,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2302,Yes,2,1,0.853,True
+1333,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2362,No,1,1,0.503,False
+1334,Research & Development,Manager,36-45,Highest 25%,11+ yrs,17861,Yes,3,0,0.085,False
+1336,Research & Development,Manager,46-60,Highest 25%,11+ yrs,19187,No,3,0,0.042,False
+1338,Human Resources,Manager,46-60,Highest 25%,6-10 yrs,19717,No,2,0,0.089,False
+1340,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3544,No,3,0,0.44,False
+1344,Research & Development,Healthcare Representative,26-35,Highest 25%,6-10 yrs,8500,No,4,0,0.041,False
+1346,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,4661,No,4,0,0.104,False
+1349,Sales,Sales Executive,36-45,Low-mid,6-10 yrs,4103,No,1,0,0.295,False
+1350,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,4249,Yes,3,0,0.65,False
+1352,Human Resources,Manager,46-60,Highest 25%,11+ yrs,14026,Yes,2,0,0.284,False
+1355,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,6893,No,1,0,0.205,False
+1356,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6125,No,1,0,0.367,False
+1358,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3669,No,4,0,0.12,False
+1360,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,10008,Yes,1,1,0.395,False
+1361,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2387,No,2,0,0.308,False
+1362,Sales,Sales Executive,36-45,Low-mid,11+ yrs,4639,No,1,0,0.535,False
+1363,Research & Development,Manufacturing Director,46-60,Mid-high,6-10 yrs,7898,No,4,0,0.043,False
+1364,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2534,No,4,0,0.35,False
+1367,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,13142,No,2,0,0.235,False
+1368,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,1611,No,4,0,0.054,False
+1369,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5363,No,4,0,0.225,False
+1371,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5071,No,4,0,0.589,False
+1372,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,13695,Yes,3,1,0.668,False
+1373,Research & Development,Manufacturing Director,46-60,Highest 25%,11+ yrs,13402,Yes,2,0,0.493,False
+1374,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2029,No,3,0,0.336,False
+1375,Research & Development,Healthcare Representative,36-45,Mid-high,11+ yrs,6377,No,3,0,0.136,False
+1377,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5429,No,3,0,0.576,False
+1379,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2785,No,4,1,0.759,True
+1380,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4614,Yes,3,1,0.737,True
+1382,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2610,No,3,0,0.055,False
+1383,Research & Development,Healthcare Representative,26-35,Mid-high,11+ yrs,6687,No,4,0,0.116,False
+1387,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4724,No,1,0,0.66,False
+1389,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6179,Yes,3,1,0.29,False
+1390,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6120,Yes,4,0,0.393,False
+1391,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,10596,No,2,0,0.595,False
+1392,Research & Development,Research Scientist,36-45,Mid-high,6-10 yrs,5467,Yes,4,0,0.436,False
+1394,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,2996,Yes,3,0,0.631,False
+1395,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9998,No,4,0,0.495,False
+1396,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4078,Yes,2,0,0.585,False
+1397,Research & Development,Healthcare Representative,36-45,Highest 25%,6-10 yrs,10920,No,3,0,0.032,False
+1399,Sales,Sales Executive,18-25,Mid-high,2-5 yrs,6232,No,3,0,0.497,False
+1401,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,13247,Yes,3,0,0.282,False
+1402,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,4081,Yes,3,0,0.663,False
+1403,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5769,Yes,4,0,0.714,True
+1405,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2394,Yes,3,1,0.669,False
+1407,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3904,No,4,0,0.485,False
+1408,Human Resources,Manager,36-45,Highest 25%,11+ yrs,16799,No,1,0,0.057,False
+1409,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,2950,No,1,0,0.79,True
+1411,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3629,No,3,0,0.471,False
+1412,Research & Development,Manufacturing Director,26-35,Highest 25%,2-5 yrs,9362,No,4,0,0.32,False
+1415,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3229,No,4,0,0.651,False
+1417,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3578,No,1,0,0.19,False
+1419,Human Resources,Human Resources,26-35,Mid-high,6-10 yrs,7988,No,1,0,0.449,False
+1420,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,4284,No,1,1,0.808,True
+1421,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,7553,Yes,4,1,0.66,False
+1422,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,17328,No,4,0,0.065,False
+1423,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,19701,Yes,1,0,0.031,False
+1424,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,14732,No,4,0,0.003,False
+1425,Sales,Sales Executive,36-45,Highest 25%,2-5 yrs,9278,Yes,2,0,0.653,False
+1427,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,1359,No,3,1,0.861,True
+1428,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4779,No,1,0,0.456,False
+1430,Research & Development,Research Director,26-35,Highest 25%,2-5 yrs,16422,No,2,0,0.255,False
+1431,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,2996,No,1,0,0.241,False
+1433,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,1261,No,2,1,0.602,False
+1434,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2099,No,1,0,0.534,False
+1435,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,5810,No,4,0,0.504,False
+1436,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5647,No,1,0,0.673,False
+1438,Research & Development,Research Scientist,46-60,Low-mid,6-10 yrs,3420,No,4,0,0.523,False
+1439,Sales,Sales Representative,18-25,Low-mid,2-5 yrs,4400,No,1,1,0.936,True
+1440,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,3500,No,3,0,0.331,False
+1441,Research & Development,Research Scientist,46-60,Lowest 25%,2-5 yrs,2066,No,1,0,0.288,False
+1443,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,17169,No,3,0,0.019,False
+1445,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4162,Yes,3,0,0.213,False
+1446,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9204,No,4,0,0.125,False
+1447,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3294,No,2,0,0.492,False
+1448,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2127,Yes,3,0,0.529,False
+1449,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,3975,No,3,0,0.051,False
+1453,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,10793,No,4,0,0.278,False
+1457,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,10096,No,4,1,0.205,False
+1458,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3646,Yes,1,1,0.788,True
+1459,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,7446,No,2,1,0.062,False
+1460,Research & Development,Healthcare Representative,36-45,Highest 25%,6-10 yrs,10851,Yes,1,0,0.28,False
+1461,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2109,No,2,0,0.288,False
+1464,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3722,Yes,4,1,0.896,True
+1465,Research & Development,Manufacturing Director,36-45,Highest 25%,2-5 yrs,9380,Yes,4,0,0.421,False
+1466,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,5486,No,1,0,0.3,False
+1467,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2742,No,3,1,0.647,False
+1468,Research & Development,Research Director,36-45,Highest 25%,6-10 yrs,13757,No,2,0,0.022,False
+1469,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,8463,No,1,0,0.197,False
+1471,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3162,No,3,0,0.248,False
+1472,Research & Development,Research Director,46-60,Highest 25%,6-10 yrs,16598,No,2,0,0.038,False
+1473,Research & Development,Healthcare Representative,46-60,Mid-high,2-5 yrs,6651,No,3,0,0.254,False
+1474,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2345,No,3,0,0.115,False
+1475,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3420,No,2,0,0.34,False
+1477,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4373,No,1,0,0.397,False
+1478,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4759,No,1,0,0.175,False
+1479,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5301,No,3,0,0.262,False
+1480,Research & Development,Laboratory Technician,36-45,Low-mid,11+ yrs,3673,No,4,0,0.501,False
+1481,Sales,Sales Executive,36-45,Low-mid,0-1 yr,4768,No,3,0,0.662,False
+1482,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,1274,No,3,0,0.302,False
+1483,Research & Development,Research Scientist,46-60,Low-mid,11+ yrs,4900,No,3,0,0.056,False
+1484,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,10466,No,2,0,0.014,False
+1485,Research & Development,Research Director,26-35,Highest 25%,11+ yrs,17007,No,1,0,0.205,False
+1486,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2909,No,3,1,0.6,False
+1487,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5765,No,2,1,0.964,True
+1489,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4599,Yes,2,1,0.833,True
+1492,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2404,No,3,0,0.53,False
+1494,Research & Development,Laboratory Technician,18-25,Low-mid,0-1 yr,3172,Yes,1,1,0.965,True
+1495,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2033,No,2,0,0.392,False
+1496,Research & Development,Manufacturing Director,36-45,Highest 25%,2-5 yrs,10209,Yes,3,0,0.728,True
+1497,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8620,No,3,0,0.157,False
+1499,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2064,No,3,0,0.2,False
+1501,Research & Development,Healthcare Representative,46-60,Low-mid,2-5 yrs,4035,Yes,3,0,0.368,False
+1502,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3838,No,2,0,0.777,True
+1503,Sales,Sales Executive,46-60,Low-mid,2-5 yrs,4591,Yes,3,0,0.592,False
+1504,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2561,No,1,1,0.865,True
+1506,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,1563,No,3,0,0.427,False
+1507,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4898,No,1,0,0.521,False
+1509,Research & Development,Laboratory Technician,46-60,Low-mid,2-5 yrs,4789,No,1,0,0.529,False
+1513,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3180,No,2,0,0.206,False
+1514,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6549,No,2,0,0.372,False
+1515,Research & Development,Healthcare Representative,26-35,Mid-high,0-1 yr,6388,Yes,3,0,0.265,False
+1516,Research & Development,Manager,26-35,Highest 25%,2-5 yrs,11244,No,4,0,0.075,False
+1520,Research & Development,Manager,46-60,Highest 25%,11+ yrs,16032,No,4,0,0.032,False
+1522,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2362,No,1,1,0.72,True
+1523,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,16328,No,1,0,0.235,False
+1525,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,8376,No,2,0,0.249,False
+1527,Sales,Manager,46-60,Highest 25%,11+ yrs,16606,No,2,0,0.11,False
+1529,Research & Development,Healthcare Representative,26-35,Highest 25%,11+ yrs,8606,No,2,0,0.174,False
+1533,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2272,No,3,0,0.63,False
+1534,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2018,No,1,1,0.491,False
+1535,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7083,Yes,3,0,0.708,True
+1537,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,4084,No,3,1,0.534,False
+1539,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,14411,Yes,4,0,0.903,True
+1541,Sales,Sales Representative,26-35,Lowest 25%,11+ yrs,2308,Yes,3,0,0.682,True
+1542,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,4841,No,2,0,0.529,False
+1543,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,4285,No,4,0,0.197,False
+1544,Research & Development,Healthcare Representative,26-35,Highest 25%,6-10 yrs,9715,No,1,0,0.161,False
+1545,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4320,No,2,0,0.33,False
+1546,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2132,No,4,0,0.168,False
+1547,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10124,Yes,4,0,0.568,False
+1548,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5473,No,1,0,0.617,False
+1549,Research & Development,Laboratory Technician,26-35,Mid-high,11+ yrs,5207,Yes,3,0,0.575,False
+1550,Human Resources,Manager,36-45,Highest 25%,11+ yrs,16437,Yes,4,0,0.311,False
+1551,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2296,No,1,0,0.676,False
+1552,Research & Development,Healthcare Representative,36-45,Low-mid,2-5 yrs,4069,Yes,4,0,0.227,False
+1553,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7441,No,2,0,0.23,False
+1554,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2430,No,3,0,0.45,False
+1555,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5878,No,2,0,0.25,False
+1556,Sales,Sales Representative,36-45,Lowest 25%,2-5 yrs,2644,Yes,4,0,0.641,False
+1557,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,6439,No,3,0,0.343,False
+1558,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2451,No,3,0,0.329,False
+1560,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6392,No,1,0,0.38,False
+1562,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,9714,No,1,1,0.339,False
+1563,Human Resources,Human Resources,36-45,Mid-high,6-10 yrs,6077,No,3,0,0.539,False
+1564,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2450,No,1,0,0.532,False
+1568,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9250,No,2,0,0.545,False
+1569,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2074,Yes,1,1,0.849,True
+1572,Research & Development,Manufacturing Director,46-60,Highest 25%,11+ yrs,10169,No,4,1,0.045,False
+1573,Research & Development,Manufacturing Director,36-45,Low-mid,2-5 yrs,4855,No,2,1,0.1,False
+1574,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,4087,No,1,0,0.218,False
+1576,Research & Development,Research Scientist,46-60,Lowest 25%,6-10 yrs,2367,No,1,0,0.709,True
+1577,Research & Development,Research Scientist,26-35,Low-mid,0-1 yr,2972,No,4,0,0.546,False
+1578,Sales,Manager,46-60,Highest 25%,11+ yrs,19586,No,4,0,0.14,False
+1580,Research & Development,Research Scientist,26-35,Mid-high,2-5 yrs,5484,No,4,0,0.23,False
+1581,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2061,No,4,0,0.33,False
+1582,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9924,No,2,0,0.176,False
+1583,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4198,No,2,0,0.539,False
+1585,Sales,Sales Executive,36-45,Mid-high,0-1 yr,6815,No,3,0,0.369,False
+1586,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4723,Yes,1,0,0.482,False
+1587,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,6142,Yes,3,0,0.613,False
+1588,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,8237,No,3,0,0.147,False
+1590,Research & Development,Healthcare Representative,26-35,Highest 25%,6-10 yrs,8853,No,4,0,0.136,False
+1591,Sales,Manager,46-60,Highest 25%,0-1 yr,19331,Yes,3,0,0.241,False
+1592,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2073,No,3,0,0.194,False
+1594,Research & Development,Laboratory Technician,36-45,Mid-high,2-5 yrs,5562,Yes,1,0,0.713,True
+1595,Research & Development,Manager,36-45,Highest 25%,0-1 yr,19613,No,4,0,0.05,False
+1596,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,3407,No,3,0,0.157,False
+1597,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5063,No,3,0,0.654,False
+1598,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4639,No,1,0,0.451,False
+1599,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,4876,No,2,0,0.586,False
+1601,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2690,No,4,0,0.187,False
+1602,Sales,Manager,46-60,Highest 25%,11+ yrs,17567,No,1,0,0.083,False
+1604,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2408,Yes,2,1,0.639,False
+1605,Research & Development,Research Scientist,18-25,Lowest 25%,2-5 yrs,2814,Yes,3,0,0.844,True
+1606,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,11245,Yes,3,0,0.616,False
+1607,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3312,No,4,0,0.063,False
+1608,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,19049,Yes,4,0,0.056,False
+1609,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2141,No,2,0,0.479,False
+1611,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,5769,Yes,1,0,0.782,True
+1612,Sales,Sales Executive,36-45,Low-mid,6-10 yrs,4385,No,1,0,0.765,True
+1613,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5332,No,1,0,0.561,False
+1614,Research & Development,Manufacturing Director,36-45,Low-mid,2-5 yrs,4663,Yes,3,0,0.672,False
+1615,Research & Development,Manufacturing Director,26-35,Low-mid,6-10 yrs,4724,No,4,0,0.203,False
+1617,Research & Development,Laboratory Technician,46-60,Low-mid,6-10 yrs,3211,No,1,0,0.429,False
+1618,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5377,No,1,0,0.096,False
+1619,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4066,No,1,0,0.17,False
+1621,Research & Development,Research Scientist,26-35,Mid-high,11+ yrs,5208,No,1,0,0.101,False
+1622,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4877,No,1,0,0.616,False
+1623,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,3117,No,4,0,0.222,False
+1624,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1569,Yes,4,1,0.901,True
+1625,Human Resources,Manager,46-60,Highest 25%,2-5 yrs,19658,No,3,0,0.035,False
+1627,Research & Development,Laboratory Technician,36-45,Low-mid,6-10 yrs,3069,No,3,0,0.109,False
+1628,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,10435,No,3,0,0.205,False
+1630,Research & Development,Healthcare Representative,26-35,Low-mid,11+ yrs,4148,No,3,0,0.014,False
+1631,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,5768,No,3,0,0.169,False
+1633,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5042,No,3,0,0.507,False
+1635,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5770,No,4,0,0.054,False
+1638,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,7756,Yes,3,0,0.133,False
+1639,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,10306,No,1,1,0.566,False
+1640,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,3936,No,2,0,0.614,False
+1641,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,7945,Yes,4,0,0.481,False
+1642,Human Resources,Human Resources,36-45,Mid-high,6-10 yrs,5743,Yes,4,0,0.699,True
+1644,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,15202,No,4,0,0.066,False
+1645,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5440,Yes,4,1,0.848,True
+1646,Research & Development,Research Scientist,18-25,Low-mid,6-10 yrs,3760,Yes,4,0,0.814,True
+1647,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3517,No,3,0,0.528,False
+1648,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2580,No,4,0,0.389,False
+1649,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2166,Yes,1,1,0.912,True
+1650,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5869,No,3,0,0.71,True
+1651,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,8008,No,1,0,0.111,False
+1653,Research & Development,Manufacturing Director,18-25,Mid-high,6-10 yrs,5206,No,3,0,0.018,False
+1654,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,5295,No,2,0,0.275,False
+1655,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,16413,No,2,0,0.079,False
+1656,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,13269,No,1,0,0.022,False
+1657,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2783,No,3,0,0.529,False
+1658,Research & Development,Research Scientist,26-35,Mid-high,11+ yrs,5433,No,2,0,0.08,False
+1659,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2013,No,2,0,0.431,False
+1661,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,13966,Yes,3,0,0.079,False
+1662,Research & Development,Manufacturing Director,36-45,Low-mid,2-5 yrs,4374,No,3,0,0.089,False
+1664,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,6842,No,1,0,0.086,False
+1665,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,17426,No,3,0,0.012,False
+1666,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,17603,No,3,0,0.035,False
+1667,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4581,Yes,4,1,0.572,False
+1668,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,4735,No,4,0,0.012,False
+1669,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4187,Yes,2,0,0.718,True
+1670,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5505,No,4,0,0.079,False
+1671,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5470,No,2,0,0.053,False
+1673,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5476,No,4,0,0.296,False
+1674,Research & Development,Laboratory Technician,46-60,Lowest 25%,2-5 yrs,2587,Yes,1,0,0.759,True
+1675,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2440,No,2,0,0.693,True
+1676,Sales,Manager,46-60,Highest 25%,2-5 yrs,15972,No,2,0,0.029,False
+1677,Research & Development,Manager,46-60,Highest 25%,6-10 yrs,15379,No,3,0,0.069,False
+1678,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,7082,Yes,3,0,0.396,False
+1680,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2728,No,1,0,0.635,False
+1681,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5368,Yes,4,0,0.424,False
+1682,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5347,No,3,0,0.348,False
+1683,Human Resources,Human Resources,36-45,Low-mid,2-5 yrs,3195,Yes,4,0,0.344,False
+1684,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3989,Yes,3,1,0.66,False
+1687,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3306,No,3,0,0.196,False
+1689,Research & Development,Healthcare Representative,46-60,Mid-high,2-5 yrs,7005,No,4,0,0.193,False
+1691,Sales,Sales Representative,46-60,Lowest 25%,6-10 yrs,2655,Yes,3,1,0.569,False
+1692,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,1393,No,2,1,0.329,False
+1693,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2570,No,4,0,0.047,False
+1694,Research & Development,Research Scientist,46-60,Low-mid,2-5 yrs,3537,No,2,0,0.773,True
+1696,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,3986,No,4,0,0.055,False
+1697,Research & Development,Healthcare Representative,46-60,Highest 25%,0-1 yr,10883,No,4,0,0.068,False
+1698,Research & Development,Laboratory Technician,26-35,Lowest 25%,11+ yrs,2028,No,2,0,0.029,False
+1700,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9525,No,4,0,0.377,False
+1701,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,2929,No,4,0,0.384,False
+1702,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2275,Yes,4,1,0.634,False
+1703,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7879,Yes,4,0,0.112,False
+1704,Research & Development,Research Scientist,26-35,Mid-high,2-5 yrs,4930,Yes,4,0,0.639,False
+1706,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7847,Yes,4,0,0.297,False
+1707,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,4401,No,3,0,0.099,False
+1708,Sales,Sales Executive,36-45,Highest 25%,6-10 yrs,9241,No,3,0,0.268,False
+1709,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,2974,No,3,0,0.427,False
+1710,Sales,Sales Representative,36-45,Low-mid,11+ yrs,4502,No,4,0,0.406,False
+1712,Research & Development,Healthcare Representative,36-45,Highest 25%,11+ yrs,10748,No,3,0,0.055,False
+1714,Human Resources,Human Resources,18-25,Lowest 25%,0-1 yr,1555,No,3,1,0.689,True
+1716,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,12936,No,3,1,0.899,True
+1718,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2305,No,3,0,0.273,False
+1719,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,16704,No,2,0,0.525,False
+1720,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3433,No,3,0,0.658,False
+1721,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3477,No,3,0,0.209,False
+1722,Human Resources,Human Resources,36-45,Mid-high,2-5 yrs,6430,No,2,0,0.355,False
+1724,Research & Development,Manufacturing Director,36-45,Mid-high,0-1 yr,6516,Yes,1,0,0.563,False
+1725,Research & Development,Laboratory Technician,18-25,Low-mid,6-10 yrs,3907,No,1,0,0.487,False
+1727,Research & Development,Healthcare Representative,46-60,Mid-high,6-10 yrs,5562,No,2,0,0.117,False
+1728,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6883,No,3,0,0.046,False
+1729,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2862,No,4,0,0.281,False
+1731,Sales,Sales Executive,46-60,Mid-high,0-1 yr,4978,No,2,0,0.49,False
+1732,Sales,Sales Executive,46-60,Highest 25%,6-10 yrs,10368,Yes,4,0,0.226,False
+1733,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,6134,Yes,1,1,0.719,True
+1734,Sales,Sales Executive,26-35,Mid-high,0-1 yr,6735,No,2,1,0.774,True
+1735,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3295,No,2,0,0.661,False
+1736,Research & Development,Manufacturing Director,26-35,Mid-high,2-5 yrs,5238,No,4,0,0.414,False
+1737,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,6472,Yes,4,0,0.121,False
+1739,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9610,No,3,0,0.408,False
+1740,Sales,Manager,36-45,Highest 25%,11+ yrs,19833,No,2,0,0.399,False
+1744,Human Resources,Human Resources,36-45,Highest 25%,2-5 yrs,9756,No,3,0,0.234,False
+1745,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,4968,No,1,0,0.228,False
+1746,Human Resources,Human Resources,18-25,Lowest 25%,2-5 yrs,2145,No,4,0,0.4,False
+1747,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2180,No,4,1,0.796,True
+1749,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,8346,No,3,0,0.389,False
+1751,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3445,No,4,0,0.188,False
+1752,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2760,No,2,1,0.853,True
+1753,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,6294,Yes,3,0,0.351,False
+1754,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,7140,No,1,0,0.452,False
+1755,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,2932,Yes,4,0,0.136,False
+1756,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5147,No,2,0,0.228,False
+1757,Sales,Sales Executive,46-60,Low-mid,2-5 yrs,4507,No,4,0,0.149,False
+1758,Sales,Sales Executive,26-35,Highest 25%,0-1 yr,8564,Yes,1,1,0.932,True
+1760,Research & Development,Laboratory Technician,36-45,Lowest 25%,6-10 yrs,2468,No,2,0,0.625,False
+1761,Sales,Sales Executive,26-35,Mid-high,0-1 yr,8161,No,3,1,0.249,False
+1762,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2109,No,1,0,0.586,False
+1763,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5294,No,3,0,0.092,False
+1764,Research & Development,Research Scientist,26-35,Lowest 25%,6-10 yrs,2718,No,2,0,0.124,False
+1766,Research & Development,Healthcare Representative,36-45,Mid-high,0-1 yr,5811,Yes,4,0,0.666,False
+1767,Research & Development,Research Scientist,36-45,Lowest 25%,0-1 yr,2437,Yes,3,1,0.945,True
+1768,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2766,No,2,0,0.323,False
+1770,Research & Development,Research Director,46-60,Highest 25%,0-1 yr,19038,No,1,0,0.044,False
+1771,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3055,No,2,0,0.08,False
+1772,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2289,No,1,0,0.236,False
+1774,Sales,Sales Executive,26-35,Low-mid,11+ yrs,4001,Yes,3,0,0.068,False
+1775,Research & Development,Manufacturing Director,46-60,Highest 25%,2-5 yrs,12965,Yes,3,0,0.083,False
+1778,Human Resources,Human Resources,36-45,Low-mid,6-10 yrs,3539,No,4,0,0.133,False
+1779,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6029,No,4,0,0.544,False
+1780,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,2679,No,2,1,0.819,True
+1782,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3702,No,3,0,0.26,False
+1783,Research & Development,Laboratory Technician,18-25,Lowest 25%,0-1 yr,2398,Yes,1,1,0.747,True
+1784,Sales,Sales Executive,26-35,Mid-high,11+ yrs,5468,No,4,0,0.667,False
+1786,Research & Development,Manager,46-60,Highest 25%,2-5 yrs,13116,No,3,0,0.401,False
+1787,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4189,No,2,0,0.605,False
+1789,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,19328,Yes,4,0,0.092,False
+1790,Research & Development,Healthcare Representative,36-45,Mid-high,11+ yrs,8321,Yes,1,0,0.367,False
+1792,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2342,Yes,2,1,0.452,False
+1794,Human Resources,Human Resources,36-45,Low-mid,6-10 yrs,4071,No,2,0,0.366,False
+1797,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5813,Yes,4,1,0.711,True
+1798,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,3143,No,1,0,0.236,False
+1799,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2044,No,4,0,0.056,False
+1800,Research & Development,Research Director,36-45,Highest 25%,2-5 yrs,13464,No,3,0,0.225,False
+1801,Sales,Sales Executive,46-60,Mid-high,2-5 yrs,7991,No,2,0,0.778,True
+1802,Research & Development,Laboratory Technician,36-45,Low-mid,2-5 yrs,3377,No,1,0,0.225,False
+1803,Research & Development,Healthcare Representative,36-45,Mid-high,0-1 yr,5538,No,1,0,0.143,False
+1804,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,5762,No,4,0,0.016,False
+1805,Human Resources,Human Resources,36-45,Lowest 25%,11+ yrs,2592,No,2,0,0.072,False
+1807,Research & Development,Laboratory Technician,26-35,Mid-high,6-10 yrs,5346,No,1,1,0.306,False
+1809,Research & Development,Manufacturing Director,36-45,Low-mid,6-10 yrs,4213,No,1,1,0.152,False
+1812,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4127,No,4,0,0.186,False
+1813,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2438,No,3,0,0.463,False
+1814,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,6870,No,2,0,0.341,False
+1815,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,10447,Yes,3,0,0.47,False
+1816,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,9667,No,3,0,0.35,False
+1818,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2148,Yes,2,1,0.618,False
+1821,Research & Development,Healthcare Representative,46-60,Highest 25%,6-10 yrs,8926,No,2,1,0.064,False
+1822,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,6513,No,4,0,0.05,False
+1823,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6799,No,3,0,0.088,False
+1824,Sales,Manager,46-60,Highest 25%,11+ yrs,16291,No,2,0,0.133,False
+1826,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2705,No,3,0,0.589,False
+1827,Research & Development,Manufacturing Director,46-60,Highest 25%,11+ yrs,10333,Yes,2,0,0.655,False
+1829,Research & Development,Healthcare Representative,36-45,Low-mid,6-10 yrs,4448,No,1,0,0.375,False
+1830,Research & Development,Research Scientist,46-60,Mid-high,6-10 yrs,6854,No,4,0,0.081,False
+1833,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9637,No,1,0,0.45,False
+1834,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3591,No,1,0,0.148,False
+1835,Sales,Sales Representative,36-45,Mid-high,2-5 yrs,5405,Yes,4,0,0.725,True
+1836,Sales,Sales Executive,26-35,Low-mid,2-5 yrs,4684,No,4,0,0.411,False
+1837,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,15787,Yes,3,0,0.536,False
+1839,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,1514,No,3,0,0.278,False
+1842,Human Resources,Human Resources,26-35,Low-mid,0-1 yr,2956,No,1,1,0.3,False
+1844,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2335,Yes,1,1,0.851,True
+1845,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5154,No,3,0,0.057,False
+1847,Research & Development,Research Scientist,36-45,Mid-high,0-1 yr,6962,Yes,2,0,0.264,False
+1849,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5675,No,4,0,0.219,False
+1850,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2379,Yes,4,0,0.571,False
+1852,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,3812,No,4,0,0.226,False
+1853,Sales,Sales Executive,26-35,Low-mid,0-1 yr,4648,No,4,0,0.625,False
+1854,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,2936,No,3,0,0.302,False
+1856,Research & Development,Laboratory Technician,46-60,Lowest 25%,2-5 yrs,2105,No,3,0,0.672,False
+1857,Research & Development,Manufacturing Director,46-60,Highest 25%,6-10 yrs,8578,No,4,0,0.025,False
+1858,Human Resources,Human Resources,26-35,Lowest 25%,2-5 yrs,2706,No,4,0,0.16,False
+1859,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,6384,No,3,0,0.307,False
+1860,Research & Development,Laboratory Technician,36-45,Low-mid,0-1 yr,3968,No,3,0,0.292,False
+1862,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9907,Yes,2,1,0.905,True
+1863,Sales,Sales Executive,46-60,Highest 25%,11+ yrs,13225,No,1,0,0.062,False
+1864,Sales,Sales Representative,26-35,Low-mid,6-10 yrs,3540,No,3,0,0.371,False
+1865,Human Resources,Human Resources,26-35,Lowest 25%,0-1 yr,2804,No,2,0,0.476,False
+1866,Research & Development,Manager,36-45,Highest 25%,11+ yrs,19392,No,3,0,0.144,False
+1867,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,19665,No,2,0,0.104,False
+1868,Research & Development,Research Scientist,26-35,Lowest 25%,0-1 yr,2439,Yes,4,1,0.837,True
+1869,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,7314,No,2,1,0.046,False
+1870,Research & Development,Research Scientist,26-35,Low-mid,6-10 yrs,4774,No,1,0,0.561,False
+1871,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,3902,No,4,0,0.144,False
+1873,Research & Development,Research Scientist,46-60,Lowest 25%,2-5 yrs,2662,No,4,0,0.232,False
+1875,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,2856,No,2,0,0.431,False
+1876,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,1081,No,4,1,0.676,False
+1878,Research & Development,Research Scientist,18-25,Lowest 25%,0-1 yr,2472,Yes,2,1,0.738,True
+1880,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5673,Yes,3,0,0.658,False
+1881,Research & Development,Laboratory Technician,26-35,Low-mid,6-10 yrs,4197,No,3,0,0.447,False
+1882,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9713,Yes,4,0,0.193,False
+1883,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2062,No,1,0,0.474,False
+1885,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4284,Yes,1,0,0.331,False
+1886,Research & Development,Manufacturing Director,26-35,Low-mid,2-5 yrs,4788,Yes,2,0,0.731,True
+1888,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5906,No,4,0,0.1,False
+1890,Human Resources,Human Resources,36-45,Low-mid,6-10 yrs,3886,No,4,0,0.46,False
+1892,Research & Development,Manager,36-45,Highest 25%,11+ yrs,16823,No,1,0,0.209,False
+1893,Research & Development,Research Scientist,26-35,Low-mid,0-1 yr,2933,Yes,3,0,0.729,True
+1898,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6500,No,3,0,0.162,False
+1900,Research & Development,Manager,46-60,Highest 25%,11+ yrs,17174,No,4,0,0.062,False
+1903,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5033,No,1,0,0.131,False
+1905,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2307,Yes,1,1,0.792,True
+1907,Research & Development,Laboratory Technician,46-60,Lowest 25%,2-5 yrs,2587,No,4,1,0.552,False
+1908,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5507,No,2,0,0.575,False
+1909,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4393,No,2,0,0.305,False
+1911,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,13348,No,1,0,0.178,False
+1912,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,6583,Yes,4,0,0.417,False
+1915,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,8103,Yes,4,0,0.624,False
+1916,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,3978,No,3,0,0.789,True
+1918,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2544,No,4,0,0.17,False
+1922,Research & Development,Healthcare Representative,36-45,Mid-high,2-5 yrs,5399,No,3,0,0.342,False
+1924,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5487,No,3,0,0.459,False
+1927,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6834,Yes,4,0,0.398,False
+1928,Sales,Sales Representative,26-35,Lowest 25%,0-1 yr,1091,No,1,1,0.901,True
+1929,Sales,Sales Executive,36-45,Mid-high,2-5 yrs,5736,No,3,0,0.585,False
+1931,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2226,No,2,0,0.394,False
+1932,Research & Development,Research Scientist,26-35,Mid-high,11+ yrs,5747,Yes,4,0,0.704,True
+1933,Sales,Sales Executive,26-35,Highest 25%,2-5 yrs,9854,Yes,3,1,0.664,False
+1934,Research & Development,Research Scientist,46-60,Mid-high,6-10 yrs,5467,No,2,0,0.073,False
+1935,Sales,Sales Executive,46-60,Mid-high,0-1 yr,5380,No,1,0,0.538,False
+1936,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5151,No,1,0,0.505,False
+1937,Research & Development,Research Scientist,36-45,Lowest 25%,11+ yrs,2133,Yes,2,0,0.389,False
+1938,Sales,Manager,46-60,Highest 25%,0-1 yr,17875,Yes,4,0,0.219,False
+1939,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2432,Yes,3,1,0.791,True
+1940,Research & Development,Research Scientist,36-45,Low-mid,2-5 yrs,4771,No,4,0,0.074,False
+1941,Research & Development,Research Director,46-60,Highest 25%,2-5 yrs,19161,No,4,0,0.101,False
+1943,Sales,Sales Executive,36-45,Mid-high,0-1 yr,5087,Yes,4,0,0.567,False
+1944,Human Resources,Human Resources,26-35,Lowest 25%,0-1 yr,2863,No,2,1,0.924,True
+1945,Sales,Sales Executive,26-35,Mid-high,2-5 yrs,5561,No,1,0,0.496,False
+1947,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2144,No,3,0,0.137,False
+1948,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3065,Yes,1,0,0.354,False
+1949,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2810,No,2,0,0.336,False
+1950,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,9888,No,4,0,0.524,False
+1951,Sales,Sales Executive,26-35,Highest 25%,6-10 yrs,8628,No,3,0,0.109,False
+1952,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2867,No,1,0,0.353,False
+1954,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,5373,No,1,0,0.272,False
+1955,Research & Development,Healthcare Representative,26-35,Mid-high,2-5 yrs,6667,No,4,0,0.05,False
+1956,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5003,No,1,0,0.398,False
+1960,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2367,No,4,1,0.712,True
+1961,Sales,Sales Representative,36-45,Lowest 25%,0-1 yr,2858,No,1,0,0.856,True
+1962,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5204,Yes,4,0,0.261,False
+1965,Sales,Sales Executive,26-35,Low-mid,6-10 yrs,4105,No,4,0,0.096,False
+1966,Research & Development,Manufacturing Director,26-35,Highest 25%,0-1 yr,9679,No,4,0,0.29,False
+1967,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,5617,Yes,4,1,0.724,True
+1968,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,10448,Yes,1,1,0.92,True
+1969,Research & Development,Research Scientist,46-60,Lowest 25%,2-5 yrs,2897,No,3,0,0.185,False
+1970,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5968,No,3,0,0.031,False
+1971,Research & Development,Healthcare Representative,36-45,Mid-high,6-10 yrs,7510,No,3,0,0.072,False
+1972,Human Resources,Human Resources,36-45,Low-mid,6-10 yrs,2991,Yes,2,0,0.699,True
+1973,Human Resources,Manager,46-60,Highest 25%,6-10 yrs,19636,Yes,2,0,0.289,False
+1974,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,1129,Yes,4,0,0.402,False
+1975,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,13341,No,1,0,0.778,True
+1976,Research & Development,Research Scientist,36-45,Low-mid,11+ yrs,4332,No,3,0,0.17,False
+1979,Research & Development,Research Director,26-35,Highest 25%,11+ yrs,11031,No,3,0,0.031,False
+1980,Research & Development,Manufacturing Director,46-60,Low-mid,2-5 yrs,4440,Yes,1,0,0.732,True
+1981,Research & Development,Healthcare Representative,18-25,Low-mid,2-5 yrs,4617,No,3,0,0.465,False
+1982,Research & Development,Laboratory Technician,18-25,Lowest 25%,2-5 yrs,2647,No,4,0,0.204,False
+1985,Research & Development,Laboratory Technician,36-45,Mid-high,6-10 yrs,6323,No,3,0,0.702,True
+1986,Sales,Sales Executive,36-45,Mid-high,11+ yrs,5677,No,2,0,0.234,False
+1987,Human Resources,Human Resources,18-25,Lowest 25%,2-5 yrs,2187,No,2,0,0.589,False
+1989,Research & Development,Laboratory Technician,26-35,Low-mid,11+ yrs,3748,No,2,0,0.127,False
+1992,Research & Development,Laboratory Technician,18-25,Low-mid,2-5 yrs,3977,Yes,3,0,0.597,False
+1993,Research & Development,Healthcare Representative,46-60,Highest 25%,11+ yrs,8633,No,3,0,0.188,False
+1994,Research & Development,Laboratory Technician,26-35,Lowest 25%,0-1 yr,2008,No,3,0,0.229,False
+1995,Sales,Sales Executive,36-45,Low-mid,11+ yrs,4440,No,2,0,0.037,False
+1996,Sales,Sales Representative,26-35,Low-mid,2-5 yrs,3067,No,3,0,0.418,False
+1997,Research & Development,Manufacturing Director,36-45,Mid-high,6-10 yrs,5321,No,3,0,0.641,False
+1998,Research & Development,Research Scientist,36-45,Mid-high,2-5 yrs,5410,Yes,1,0,0.718,True
+1999,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2782,No,4,0,0.093,False
+2000,Research & Development,Research Director,46-60,Highest 25%,11+ yrs,11957,No,2,0,0.012,False
+2003,Research & Development,Laboratory Technician,26-35,Lowest 25%,2-5 yrs,2660,Yes,3,0,0.766,True
+2007,Research & Development,Research Scientist,18-25,Low-mid,2-5 yrs,3375,No,3,0,0.145,False
+2008,Research & Development,Research Scientist,26-35,Mid-high,6-10 yrs,5098,No,3,0,0.041,False
+2009,Research & Development,Healthcare Representative,26-35,Low-mid,6-10 yrs,4878,Yes,4,0,0.604,False
+2010,Research & Development,Laboratory Technician,26-35,Lowest 25%,6-10 yrs,2837,No,2,0,0.848,True
+2012,Research & Development,Laboratory Technician,36-45,Lowest 25%,0-1 yr,2406,No,4,0,0.474,False
+2013,Sales,Sales Representative,26-35,Lowest 25%,2-5 yrs,2269,No,2,0,0.686,True
+2014,Research & Development,Research Scientist,36-45,Low-mid,6-10 yrs,4108,No,4,0,0.284,False
+2015,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,13206,No,3,0,0.121,False
+2016,Sales,Sales Executive,26-35,Highest 25%,11+ yrs,10422,No,4,0,0.063,False
+2017,Research & Development,Research Director,36-45,Highest 25%,11+ yrs,13744,Yes,4,0,0.123,False
+2018,Sales,Sales Executive,18-25,Low-mid,2-5 yrs,4907,Yes,3,0,0.659,False
+2019,Sales,Sales Representative,46-60,Low-mid,6-10 yrs,3482,No,4,0,0.294,False
+2020,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2436,Yes,4,0,0.676,False
+2021,Sales,Sales Representative,18-25,Lowest 25%,2-5 yrs,2380,Yes,1,0,0.87,True
+2022,Research & Development,Manager,36-45,Highest 25%,6-10 yrs,19431,No,4,0,0.033,False
+2023,Sales,Sales Representative,18-25,Lowest 25%,0-1 yr,1790,No,1,1,0.873,True
+2024,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,7644,No,4,0,0.136,False
+2025,Research & Development,Manufacturing Director,36-45,Mid-high,2-5 yrs,5131,No,2,0,0.097,False
+2026,Research & Development,Healthcare Representative,46-60,Mid-high,11+ yrs,6306,No,3,0,0.034,False
+2027,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,4787,Yes,4,1,0.366,False
+2031,Research & Development,Manager,36-45,Highest 25%,11+ yrs,18880,No,3,0,0.191,False
+2032,Research & Development,Laboratory Technician,46-60,Lowest 25%,6-10 yrs,2339,No,3,1,0.439,False
+2034,Research & Development,Manufacturing Director,36-45,Highest 25%,11+ yrs,13570,No,2,0,0.116,False
+2035,Sales,Sales Executive,26-35,Mid-high,6-10 yrs,6712,No,3,0,0.119,False
+2036,Sales,Sales Executive,36-45,Mid-high,11+ yrs,5406,No,4,0,0.203,False
+2037,Sales,Sales Executive,36-45,Highest 25%,2-5 yrs,8938,No,2,0,0.129,False
+2038,Research & Development,Research Scientist,26-35,Lowest 25%,2-5 yrs,2439,No,1,0,0.406,False
+2040,Human Resources,Human Resources,26-35,Highest 25%,6-10 yrs,8837,Yes,4,0,0.436,False
+2041,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,5343,No,4,0,0.197,False
+2044,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,6728,No,3,1,0.279,False
+2045,Sales,Sales Executive,36-45,Mid-high,6-10 yrs,6652,No,4,0,0.51,False
+2046,Sales,Sales Executive,36-45,Low-mid,2-5 yrs,4850,No,3,0,0.461,False
+2048,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2809,No,3,0,0.221,False
+2049,Research & Development,Healthcare Representative,26-35,Mid-high,6-10 yrs,5689,Yes,3,0,0.353,False
+2051,Research & Development,Research Scientist,36-45,Lowest 25%,2-5 yrs,2001,No,3,0,0.045,False
+2052,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,2977,No,4,0,0.131,False
+2053,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4025,Yes,2,0,0.783,True
+2054,Research & Development,Research Scientist,26-35,Low-mid,2-5 yrs,3785,No,1,0,0.686,True
+2055,Sales,Sales Executive,46-60,Highest 25%,2-5 yrs,10854,Yes,1,1,0.844,True
+2056,Sales,Sales Executive,36-45,Highest 25%,11+ yrs,12031,No,4,0,0.579,False
+2057,Research & Development,Manufacturing Director,26-35,Highest 25%,6-10 yrs,9936,No,1,0,0.157,False
+2060,Sales,Sales Representative,26-35,Low-mid,2-5 yrs,2966,No,3,0,0.495,False
+2061,Research & Development,Laboratory Technician,36-45,Lowest 25%,2-5 yrs,2571,No,4,0,0.201,False
+2062,Research & Development,Healthcare Representative,36-45,Highest 25%,6-10 yrs,9991,No,1,0,0.11,False
+2064,Research & Development,Manufacturing Director,26-35,Mid-high,6-10 yrs,6142,Yes,2,0,0.512,False
+2065,Sales,Sales Executive,46-60,Mid-high,6-10 yrs,5390,No,2,0,0.21,False
+2068,Research & Development,Laboratory Technician,26-35,Low-mid,2-5 yrs,4404,No,3,0,0.36,False

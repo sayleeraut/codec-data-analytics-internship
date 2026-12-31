@@ -1,0 +1,6 @@
+,PR-AUC,ROC-AUC,Precision,Recall,F1,Alerts
+Isolation Forest,0.032,0.941,0.045,0.243,0.075,403
+Autoencoder,0.072,0.963,0.117,0.459,0.186,291
+Logistic Regression + weights,0.744,0.982,0.96,0.649,0.774,50
+Random Forest + under-sampling,0.782,0.981,0.979,0.622,0.76,47
+Random Forest + SMOTE,0.809,0.965,0.869,0.716,0.785,61

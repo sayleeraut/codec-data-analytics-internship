@@ -1,0 +1,4 @@
+,Accuracy,Macro F1
+Always negative,0.635,0.259
+VADER,0.565,0.526
+TF-IDF + Logistic Regression,0.797,0.744

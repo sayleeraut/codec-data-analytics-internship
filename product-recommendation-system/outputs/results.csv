@@ -1,0 +1,5 @@
+,Precision@10,Recall@10,NDCG@10,Products ever suggested
+Popularity,0.0309,0.0203,0.0343,70
+Content-based,0.0618,0.0558,0.0795,1690
+Item-based CF,0.069,0.0566,0.0881,1371
+SVD,0.0732,0.0601,0.0915,734
